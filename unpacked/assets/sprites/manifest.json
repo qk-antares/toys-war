@@ -1,0 +1,6115 @@
+{
+  "towers": {
+    "gun": {
+      "width": 40.7,
+      "height": 62,
+      "muzzle": [
+        15.1,
+        -30.3
+      ],
+      "image_file": "assets/sprites/towers/gun.webp",
+      "image_bytes": 10484
+    },
+    "cannon": {
+      "width": 44.3,
+      "height": 57,
+      "muzzle": [
+        17.7,
+        -27.0
+      ],
+      "image_file": "assets/sprites/towers/cannon.webp",
+      "image_bytes": 10214
+    },
+    "tesla": {
+      "width": 40.3,
+      "height": 67,
+      "muzzle": [
+        0.0,
+        -47.0
+      ],
+      "image_file": "assets/sprites/towers/tesla.webp",
+      "image_bytes": 10234
+    },
+    "laser": {
+      "width": 33.7,
+      "height": 67,
+      "muzzle": [
+        1.0,
+        -46.3
+      ],
+      "image_file": "assets/sprites/towers/laser.webp",
+      "image_bytes": 9478
+    },
+    "scatter": {
+      "width": 53.7,
+      "height": 61.82,
+      "muzzle": [
+        18.7,
+        -34.3
+      ],
+      "previousFile": "scatter.webp",
+      "source": "Codex 依原圖重繪（generated-review/buildings/shot-tower-v1，原圖 research/images/aec6e0d517976376.webp；Claude 2026-11-23 審過採用）",
+      "image_file": "assets/sprites/towers/scatter.webp",
+      "image_bytes": 33008
+    },
+    "radiation": {
+      "width": 38.0,
+      "height": 61,
+      "muzzle": [
+        0.0,
+        -41.9
+      ],
+      "image_file": "assets/sprites/towers/radiation.webp",
+      "image_bytes": 9580
+    },
+    "beam": {
+      "width": 47.3,
+      "height": 56,
+      "muzzle": [
+        12.8,
+        -18.0
+      ],
+      "image_file": "assets/sprites/towers/beam.webp",
+      "image_bytes": 11680
+    },
+    "antiAir": {
+      "width": 60.3,
+      "height": 53,
+      "muzzle": [
+        22,
+        -36
+      ],
+      "image_file": "assets/sprites/towers/antiAir.webp",
+      "image_bytes": 40956
+    },
+    "mortar": {
+      "width": 50.0,
+      "height": 57,
+      "muzzle": [
+        6,
+        -43
+      ],
+      "image_file": "assets/sprites/towers/mortar.webp",
+      "image_bytes": 41764
+    }
+  },
+  "units": [
+    {
+      "width": 20.7,
+      "height": 28,
+      "image_file": "assets/sprites/units/00.webp",
+      "image_bytes": 3862
+    },
+    {
+      "width": 42.3,
+      "height": 33,
+      "image_file": "assets/sprites/units/01.webp",
+      "image_bytes": 7710
+    },
+    {
+      "width": 33.6,
+      "height": 23,
+      "image_file": "assets/sprites/units/02.webp",
+      "image_bytes": 3634
+    },
+    {
+      "width": 42.0,
+      "height": 32,
+      "image_file": "assets/sprites/units/03.webp",
+      "image_bytes": 7900
+    },
+    {
+      "width": 42.0,
+      "height": 32,
+      "image_file": "assets/sprites/units/04.webp",
+      "image_bytes": 7662
+    },
+    {
+      "width": 32.5,
+      "height": 38,
+      "image_file": "assets/sprites/units/05.webp",
+      "image_bytes": 41982
+    },
+    {
+      "width": 43.3,
+      "height": 38,
+      "image_file": "assets/sprites/units/06.webp",
+      "image_bytes": 43874
+    },
+    {
+      "width": 24.7,
+      "height": 35,
+      "image_file": "assets/sprites/units/07.webp",
+      "image_bytes": 38648
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/08.webp",
+      "image_bytes": 173344
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/09.webp",
+      "image_bytes": 127858
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/10.webp",
+      "image_bytes": 173638
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/11.webp",
+      "image_bytes": 174290
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/12.webp",
+      "image_bytes": 163900
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/13.webp",
+      "image_bytes": 166820
+    },
+    {
+      "width": 38,
+      "height": 38,
+      "image_file": "assets/sprites/units/14.webp",
+      "image_bytes": 204536
+    },
+    {
+      "width": 32.5,
+      "height": 28.7,
+      "image_file": "assets/sprites/units/15.webp",
+      "image_bytes": 57842
+    },
+    {
+      "width": 32.5,
+      "height": 31.95,
+      "image_file": "assets/sprites/units/16.webp",
+      "image_bytes": 57164
+    }
+  ],
+  "factories": {
+    "brick": {
+      "width": 31.7,
+      "height": 36,
+      "image_file": "assets/sprites/factories/brick.webp",
+      "image_bytes": 5586
+    },
+    "screw": {
+      "width": 33.0,
+      "height": 49,
+      "image_file": "assets/sprites/factories/screw.webp",
+      "image_bytes": 7246
+    },
+    "crystal": {
+      "width": 41.0,
+      "height": 47,
+      "image_file": "assets/sprites/factories/crystal.webp",
+      "image_bytes": 9454
+    },
+    "plastic": {
+      "width": 27.0,
+      "height": 38,
+      "image_file": "assets/sprites/factories/plastic.webp",
+      "image_bytes": 5564
+    }
+  },
+  "ui": {
+    "airImpactBurst": {
+      "width": 160,
+      "height": 113,
+      "source": "Codex CG-mine-radiation explosion.png（image_gen 火焰煙霧，2026-12-07 縮成 160×113 給防空塔命中用；使用者 2026-12-06 19:25 「命中的時候也要有火光跟煙霧」「看一下 codex 的」）",
+      "image_file": "assets/sprites/ui/airImpactBurst.webp",
+      "image_bytes": 11236
+    },
+    "toxicPuff": {
+      "width": 220,
+      "height": 106,
+      "source": "Codex CG-mine-radiation toxic.png（image_gen 黃綠毒氣，縮成 220×106、收邊去黃邊；使用者 2026-12-06 19:36「輻射塔 毒氣圖組 接入」）",
+      "image_file": "assets/sprites/ui/toxicPuff.webp",
+      "image_bytes": 7456
+    },
+    "mortarLaunchRing": {
+      "width": 260,
+      "height": 121,
+      "source": "Codex CF-mortar-smoke radial-smoke.png（image_gen 環狀煙圈，縮成 260×121；使用者 2026-12-06 19:36「迫擊炮環狀發射煙圈也接入」）",
+      "image_file": "assets/sprites/ui/mortarLaunchRing.webp",
+      "image_bytes": 17158
+    },
+    "blastFlow": {
+      "width": 1344,
+      "height": 1008,
+      "source": "Codex CJ-explosion-60fps transparent-flow（image_gen 32 關鍵幀＋運動插值 81 幀）每隔一幀取 41 幀、縮成 168 px、8 欄；使用者 2026-12-06 20:00「接入新版的破擊炮 防空塔 地雷動畫」",
+      "image_file": "assets/sprites/ui/blastFlow.webp",
+      "image_bytes": 294988
+    },
+    "airburstFlow": {
+      "width": 1344,
+      "height": 1008,
+      "source": "Codex CK-airburst-60fps transparent-flow（image_gen 32 關鍵幀＋運動插值 81 幀）每隔一幀取 41 幀、縮成 168 px、8 欄；使用者 2026-12-06 20:00",
+      "image_file": "assets/sprites/ui/airburstFlow.webp",
+      "image_bytes": 302984
+    },
+    "fireWallBurst": {
+      "width": 96,
+      "height": 128,
+      "source": "Codex CD-fire-wall burst-sheet.png（12 格 192×256，錨點 96,230；2026-12-04 整合為 Lv8 火焰牆定時噴火）",
+      "image_file": "assets/sprites/ui/fireWallBurst.webp",
+      "image_bytes": 39196
+    },
+    "spellUi_stripe": {
+      "width": 256,
+      "height": 85,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellUi_stripe.webp",
+      "image_bytes": 10356
+    },
+    "spellUi_waiting": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellUi_waiting.webp",
+      "image_bytes": 4786
+    },
+    "spellUi_frame": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellUi_frame.webp",
+      "image_bytes": 1766
+    },
+    "spellUi_selected": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellUi_selected.webp",
+      "image_bytes": 2912
+    },
+    "spellUi_queue": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellUi_queue.webp",
+      "image_bytes": 2824
+    },
+    "spellIcon_hypnosis": {
+      "width": 192,
+      "height": 192,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellIcon_hypnosis.webp",
+      "image_bytes": 5644
+    },
+    "spellIcon_weaken": {
+      "width": 192,
+      "height": 192,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellIcon_weaken.webp",
+      "image_bytes": 6844
+    },
+    "spellIcon_rage": {
+      "width": 192,
+      "height": 192,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellIcon_rage.webp",
+      "image_bytes": 7920
+    },
+    "spellIcon_heal": {
+      "width": 192,
+      "height": 192,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/ui/spellIcon_heal.webp",
+      "image_bytes": 6310
+    },
+    "item_suspension": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 鐵匠鋪強化頁原圖裁切（generated-review/ui/BY-materials/suspension.png）；懸吊架；2026-12-01",
+      "image_file": "assets/sprites/ui/item_suspension.webp",
+      "image_bytes": 1308
+    },
+    "item_wire": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/BY-materials，generated:true，原圖未找到）；電纜；2026-12-01",
+      "image_file": "assets/sprites/ui/item_wire.webp",
+      "image_bytes": 1398
+    },
+    "item_axle": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 鐵匠鋪強化頁原圖裁切（generated-review/ui/BY-materials/axle.png）；軸承；2026-12-01",
+      "image_file": "assets/sprites/ui/item_axle.webp",
+      "image_bytes": 1790
+    },
+    "item_spring": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 鐵匠鋪強化頁原圖裁切（generated-review/ui/BY-materials/spring.png）；彈簧；2026-12-01",
+      "image_file": "assets/sprites/ui/item_spring.webp",
+      "image_bytes": 2020
+    },
+    "item_magnet": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 強化頁原圖裁切（Codex source-128）（generated-review/ui/BY-materials/magnet-source-128.webp）；磁鐵；2026-12-01",
+      "image_file": "assets/sprites/ui/item_magnet.webp",
+      "image_bytes": 1176
+    },
+    "item_gear": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 強化頁原圖裁切（Codex source-128）（generated-review/ui/BY-materials/gear-source-128.webp）；齒輪；2026-12-01",
+      "image_file": "assets/sprites/ui/item_gear.webp",
+      "image_bytes": 1834
+    },
+    "item_metalPipe": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 鐵匠鋪強化頁原圖裁切（generated-review/ui/BY-materials/metalPipe.png）；金屬管；2026-12-01",
+      "image_file": "assets/sprites/ui/item_metalPipe.webp",
+      "image_bytes": 1218
+    },
+    "item_glue": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 鐵匠鋪強化頁原圖裁切（generated-review/ui/BY-materials/glue.png）；膠水；2026-12-01",
+      "image_file": "assets/sprites/ui/item_glue.webp",
+      "image_bytes": 1572
+    },
+    "item_deconium": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/BY-materials，generated:true，原圖未找到）；裝飾合金；2026-12-01",
+      "image_file": "assets/sprites/ui/item_deconium.webp",
+      "image_bytes": 1582
+    },
+    "item_amber": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 強化頁原圖裁切（Codex source-128）（generated-review/ui/BY-materials/amber-source-128.webp）；琥珀；2026-12-01",
+      "image_file": "assets/sprites/ui/item_amber.webp",
+      "image_bytes": 1412
+    },
+    "item_redCrystal": {
+      "width": 96,
+      "height": 96,
+      "source": "繁中 93c7Az5wYNE 鐵匠鋪強化頁原圖裁切（generated-review/claude-frames/enhance93c/redCrystal-crop.png）；紅水晶；2026-12-01",
+      "image_file": "assets/sprites/ui/item_redCrystal.webp",
+      "image_bytes": 1218
+    },
+    "item_robonium": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/BY-materials，generated:true，原圖未找到）；機械合金；2026-12-01",
+      "image_file": "assets/sprites/ui/item_robonium.webp",
+      "image_bytes": 1494
+    },
+    "heroSearchHatch": {
+      "width": 277,
+      "height": 280,
+      "source": "Codex BD（generated-review/ui/BD-hero-exploration-hatch，英雄技能探索中央圓艙；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/heroSearchHatch.webp",
+      "image_bytes": 19754
+    },
+    "collect": {
+      "width": 26.0,
+      "height": 24,
+      "image_file": "assets/sprites/ui/collect.webp",
+      "image_bytes": 3584
+    },
+    "save": {
+      "width": 24.3,
+      "height": 24,
+      "image_file": "assets/sprites/ui/save.webp",
+      "image_bytes": 3564
+    },
+    "army": {
+      "width": 22.7,
+      "height": 26,
+      "image_file": "assets/sprites/ui/army.webp",
+      "image_bytes": 4294
+    },
+    "build": {
+      "width": 27.0,
+      "height": 26,
+      "image_file": "assets/sprites/ui/build.webp",
+      "image_bytes": 4820
+    },
+    "battle": {
+      "width": 39.3,
+      "height": 40,
+      "image_file": "assets/sprites/ui/battle.webp",
+      "image_bytes": 7388
+    },
+    "resourceCounter": {
+      "width": 161,
+      "height": 30,
+      "image_file": "assets/sprites/ui/resourceCounter.webp",
+      "image_bytes": 10372
+    },
+    "battleFrame": {
+      "width": 640,
+      "height": 80,
+      "image_file": "assets/sprites/ui/battleFrame.webp",
+      "image_bytes": 108386
+    },
+    "defenseFrame": {
+      "width": 1536,
+      "height": 1024,
+      "image_file": "assets/sprites/ui/defenseFrame.webp",
+      "image_bytes": 21870
+    },
+    "gemAtlas": {
+      "width": 1536,
+      "height": 1024,
+      "image_file": "assets/sprites/ui/gemAtlas.webp",
+      "image_bytes": 116732
+    },
+    "currencyAtlas": {
+      "width": 28,
+      "height": 28,
+      "image_file": "assets/sprites/ui/currencyAtlas.webp",
+      "image_bytes": 118688
+    },
+    "gemMountBoard": {
+      "width": 320,
+      "height": 320,
+      "image_file": "assets/sprites/ui/gemMountBoard.webp",
+      "image_bytes": 93646
+    },
+    "dailyChests": {
+      "width": 1024,
+      "height": 1024,
+      "image_file": "assets/sprites/ui/dailyChests.webp",
+      "image_bytes": 125528
+    },
+    "playerFrame": {
+      "width": 226,
+      "height": 64,
+      "image_file": "assets/sprites/ui/playerFrame.webp",
+      "image_bytes": 49272
+    },
+    "dockBuild": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/dockBuild.webp",
+      "image_bytes": 22154
+    },
+    "dockForge": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/dockForge.webp",
+      "image_bytes": 23576
+    },
+    "dockShop": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/dockShop.webp",
+      "image_bytes": 25226
+    },
+    "dockOther": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/dockOther.webp",
+      "image_bytes": 23398
+    },
+    "dockCountry": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/dockCountry.webp",
+      "image_bytes": 24480
+    },
+    "dockGuild": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/dockGuild.webp",
+      "image_bytes": 23018
+    },
+    "productionSocket": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/productionSocket.webp",
+      "image_bytes": 6454
+    },
+    "guildRaidEntry": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/guildRaidEntry.webp",
+      "image_bytes": 11718
+    },
+    "equipmentWeapon": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/equipmentWeapon.webp",
+      "image_bytes": 4054
+    },
+    "equipmentArmor": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/equipmentArmor.webp",
+      "image_bytes": 3822
+    },
+    "equipmentAccessory": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/equipmentAccessory.webp",
+      "image_bytes": 4184
+    },
+    "equipmentBoots": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/equipmentBoots.webp",
+      "image_bytes": 3362
+    },
+    "trainingBook": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/trainingBook.webp",
+      "image_bytes": 8348
+    },
+    "defenseReward": {
+      "width": 960,
+      "height": 90,
+      "image_file": "assets/sprites/ui/defenseReward.webp",
+      "image_bytes": 15466
+    },
+    "newbieWeapon": {
+      "width": 192,
+      "height": 192,
+      "image_file": "assets/sprites/ui/newbieWeapon.webp",
+      "image_bytes": 7076
+    },
+    "newbieBattery": {
+      "width": 192,
+      "height": 192,
+      "image_file": "assets/sprites/ui/newbieBattery.webp",
+      "image_bytes": 7162
+    },
+    "newbieEngine": {
+      "width": 64,
+      "height": 64,
+      "image_file": "assets/sprites/ui/newbieEngine.webp",
+      "image_bytes": 34474
+    },
+    "compositeArmorII": {
+      "width": 64,
+      "height": 64,
+      "image_file": "assets/sprites/ui/compositeArmorII.webp",
+      "image_bytes": 36654
+    },
+    "blueSoul": {
+      "width": 64,
+      "height": 64,
+      "image_file": "assets/sprites/ui/blueSoul.webp",
+      "image_bytes": 26526
+    },
+    "purpleSoul": {
+      "width": 64,
+      "height": 64,
+      "image_file": "assets/sprites/ui/purpleSoul.webp",
+      "image_bytes": 28126
+    },
+    "luckyCoin": {
+      "width": 32,
+      "height": 32,
+      "image_file": "assets/sprites/ui/luckyCoin.webp",
+      "image_bytes": 15820
+    },
+    "trainingLevelStar": {
+      "width": 40,
+      "height": 40,
+      "image_file": "assets/sprites/ui/trainingLevelStar.webp",
+      "image_bytes": 11190
+    },
+    "playerLevelStar": {
+      "width": 40,
+      "height": 40,
+      "image_file": "assets/sprites/ui/playerLevelStar.webp",
+      "image_bytes": 3974,
+      "source": "trainingLevelStar recoloured gold (2026-12-08; user asked for the original player-level star look, traditional-33m30.png: gold star, brown edge, red number)"
+    },
+    "doubleGun": {
+      "width": 80,
+      "height": 80,
+      "image_file": "assets/sprites/ui/doubleGun.webp",
+      "image_bytes": 10340
+    },
+    "gear_sniperRifle": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_sniperRifle.webp",
+      "image_bytes": 3094
+    },
+    "gear_sniperRifle2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_sniperRifle2.webp",
+      "image_bytes": 4378
+    },
+    "gear_grenadeGun": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_grenadeGun.webp",
+      "image_bytes": 3332
+    },
+    "gear_grenadeGun2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_grenadeGun2.webp",
+      "image_bytes": 4590
+    },
+    "gear_grenadeGun3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_grenadeGun3.webp",
+      "image_bytes": 4448
+    },
+    "gear_submachineGun": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_submachineGun.webp",
+      "image_bytes": 3162
+    },
+    "gear_submachineGun2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_submachineGun2.webp",
+      "image_bytes": 4488
+    },
+    "gear_submachineGun3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_submachineGun3.webp",
+      "image_bytes": 4394
+    },
+    "gear_radiationGun": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_radiationGun.webp",
+      "image_bytes": 4704
+    },
+    "gear_radiationGun2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_radiationGun2.webp",
+      "image_bytes": 5930
+    },
+    "gear_radiationGun3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_radiationGun3.webp",
+      "image_bytes": 5920
+    },
+    "gear_lightningGun": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_lightningGun.webp",
+      "image_bytes": 5862
+    },
+    "gear_lightningGun2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_lightningGun2.webp",
+      "image_bytes": 7220
+    },
+    "gear_lightningGun3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_lightningGun3.webp",
+      "image_bytes": 7078
+    },
+    "gear_bronzeVest": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-bronzeVest.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_bronzeVest，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_bronzeVest.webp",
+      "image_bytes": 5290
+    },
+    "gear_compositeArmor": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-compositeArmor.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_compositeArmor，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_compositeArmor.webp",
+      "image_bytes": 5246
+    },
+    "gear_copperArmor": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-copperArmor.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_copperArmor，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_copperArmor.webp",
+      "image_bytes": 5714
+    },
+    "gear_copperArmor2": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-copperArmor2.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_copperArmor2，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_copperArmor2.webp",
+      "image_bytes": 5868
+    },
+    "gear_copperArmor3": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-copperArmor3.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_copperArmor3，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_copperArmor3.webp",
+      "image_bytes": 6606
+    },
+    "gear_jadeArmor": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_jadeArmor.webp",
+      "image_bytes": 3812
+    },
+    "gear_jadeArmor2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_jadeArmor2.webp",
+      "image_bytes": 4888
+    },
+    "gear_jadeArmor3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_jadeArmor3.webp",
+      "image_bytes": 4756
+    },
+    "gear_ironAngel": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_ironAngel.webp",
+      "image_bytes": 4620
+    },
+    "gear_ironAngel2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_ironAngel2.webp",
+      "image_bytes": 6078
+    },
+    "gear_ironAngel3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_ironAngel3.webp",
+      "image_bytes": 5830
+    },
+    "gear_blazingArmor": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_blazingArmor.webp",
+      "image_bytes": 5262
+    },
+    "gear_blazingArmor2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_blazingArmor2.webp",
+      "image_bytes": 6342
+    },
+    "gear_blazingArmor3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_blazingArmor3.webp",
+      "image_bytes": 6322
+    },
+    "gear_intermediateBattery": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-intermediateBattery.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_intermediateBattery，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_intermediateBattery.webp",
+      "image_bytes": 5808
+    },
+    "gear_advancedBattery": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-advancedBattery.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_advancedBattery，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_advancedBattery.webp",
+      "image_bytes": 5638
+    },
+    "gear_morningStar2": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-morningStar2.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_morningStar2，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_morningStar2.webp",
+      "image_bytes": 6324
+    },
+    "gear_morningStar3": {
+      "width": 128,
+      "height": 128,
+      "previousFile": "gear-morningStar3.webp",
+      "source": "Codex 生成（generated-review/ui/AI-existing-gear-compact/gear_morningStar3，取代 Claude 向量暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gear_morningStar3.webp",
+      "image_bytes": 6166
+    },
+    "gear_fairyTear2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_fairyTear2.webp",
+      "image_bytes": 4418
+    },
+    "gear_fairyTear3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_fairyTear3.webp",
+      "image_bytes": 4304
+    },
+    "gear_vulcan2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_vulcan2.webp",
+      "image_bytes": 4990
+    },
+    "gear_vulcan3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_vulcan3.webp",
+      "image_bytes": 4916
+    },
+    "gear_apolloWrath2": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_apolloWrath2.webp",
+      "image_bytes": 4802
+    },
+    "gear_apolloWrath3": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gear_apolloWrath3.webp",
+      "image_bytes": 4706
+    },
+    "gearOrig_ironAngel2": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_ironAngel2.webp",
+      "image_bytes": 12574
+    },
+    "gearOrig_lightningGun2": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-lightningGun2.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-lightningGun2.png，2026-11-24 採用）：去掉左上綠星與數字 5，保留原圖造型；圓角由 Claude 加透明遮罩",
+      "image_file": "assets/sprites/ui/gearOrig_lightningGun2.webp",
+      "image_bytes": 18076
+    },
+    "gearOrig_submachineGun2": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-submachineGun2.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-submachineGun2.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_submachineGun2.webp",
+      "image_bytes": 13566
+    },
+    "gearOrig_grenadeGun3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_grenadeGun3.webp",
+      "image_bytes": 10740
+    },
+    "gearOrig_jadeArmor3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_jadeArmor3.webp",
+      "image_bytes": 10092
+    },
+    "gearOrig_fairyTear2": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_fairyTear2.webp",
+      "image_bytes": 12068
+    },
+    "gearOrig_fairyTear3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_fairyTear3.webp",
+      "image_bytes": 12644
+    },
+    "gearOrig_abyssGun": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_abyssGun.webp",
+      "image_bytes": 15292
+    },
+    "gearOrig_newbieWeapon": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-newbieWeapon.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-newbieWeapon.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_newbieWeapon.webp",
+      "image_bytes": 11870
+    },
+    "gearOrig_doubleGun": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_doubleGun.webp",
+      "image_bytes": 12618
+    },
+    "gearOrig_sniperRifle": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearOrig_sniperRifle.webp",
+      "image_bytes": 5380
+    },
+    "gearOrig_grenadeGun": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_grenadeGun.webp",
+      "image_bytes": 10496
+    },
+    "gearOrig_lightningGun3": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BQ-lightning-original/candidate-v2-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_lightningGun3.webp",
+      "image_bytes": 6290
+    },
+    "gearOrig_blazingArmor3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_blazingArmor3.webp",
+      "image_bytes": 12686
+    },
+    "gearOrig_apolloWrath3": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BR-apollo-original/candidate-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_apolloWrath3.webp",
+      "image_bytes": 7756
+    },
+    "gearOrig_radiationGun": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearOrig_radiationGun.webp",
+      "image_bytes": 6094
+    },
+    "gearOrig_abyssArmor": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_abyssArmor.webp",
+      "image_bytes": 14210
+    },
+    "gearOrig_abyssBoots": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_abyssBoots.webp",
+      "image_bytes": 10970
+    },
+    "gearOrig_abyssBattery": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_abyssBattery.webp",
+      "image_bytes": 14422
+    },
+    "gearOrig_jadeArmor2": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_jadeArmor2.webp",
+      "image_bytes": 10272
+    },
+    "gearOrig_vulcan3": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearOrig_vulcan3.webp",
+      "image_bytes": 5430
+    },
+    "gearRegen_sniperRifle2": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearRegen_sniperRifle2.webp",
+      "image_bytes": 5454
+    },
+    "gearRegen_grenadeGun2": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearRegen_grenadeGun2.webp",
+      "image_bytes": 5560
+    },
+    "gearRegen_radiationGun2": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_radiationGun2.webp",
+      "image_bytes": 7798
+    },
+    "gearRegen_radiationGun3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_radiationGun3.webp",
+      "image_bytes": 7874
+    },
+    "gearRegen_submachineGun": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_submachineGun.webp",
+      "image_bytes": 6196
+    },
+    "gearRegen_submachineGun3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_submachineGun3.webp",
+      "image_bytes": 6322
+    },
+    "gearRegen_lightningGun": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_lightningGun.webp",
+      "image_bytes": 5012
+    },
+    "gearRegen_blazingArmor": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_blazingArmor.webp",
+      "image_bytes": 4892
+    },
+    "gearRegen_blazingArmor2": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_blazingArmor2.webp",
+      "image_bytes": 4696
+    },
+    "gearRegen_ironAngel": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_ironAngel.webp",
+      "image_bytes": 4968
+    },
+    "gearRegen_ironAngel3": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearRegen_ironAngel3.webp",
+      "image_bytes": 5088
+    },
+    "gearRegen_jadeArmor": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearRegen_jadeArmor.webp",
+      "image_bytes": 4570
+    },
+    "gearRegen_vulcan2": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/gearRegen_vulcan2.webp",
+      "image_bytes": 6128
+    },
+    "gearRegen_apolloWrath2": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-regen-apolloWrath2.webp",
+      "source": "user 2026-11-20 阿波羅裝備",
+      "image_file": "assets/sprites/ui/gearRegen_apolloWrath2.webp",
+      "image_bytes": 8078
+    },
+    "skillOrig_blink": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_blink.webp",
+      "image_bytes": 7202
+    },
+    "skillOrig_relocate": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_relocate.webp",
+      "image_bytes": 8686
+    },
+    "skillOrig_plunder": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_plunder.webp",
+      "image_bytes": 9228
+    },
+    "skillOrig_agility": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_agility.webp",
+      "image_bytes": 8062
+    },
+    "event_alert": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-alert.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_alert，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_alert.png",
+      "image_bytes": 30711
+    },
+    "event_report": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-report.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_report，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_report.png",
+      "image_bytes": 24480
+    },
+    "event_gearFest": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-gearFest.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_gearFest，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_gearFest.png",
+      "image_bytes": 32071
+    },
+    "event_slot": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-slot.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_slot，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_slot.png",
+      "image_bytes": 41111
+    },
+    "event_signIn": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-signIn.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_signIn，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_signIn.png",
+      "image_bytes": 31975
+    },
+    "event_vip": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-vip.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_vip，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_vip.png",
+      "image_bytes": 22289
+    },
+    "event_luckyBag": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-luckyBag.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_luckyBag，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_luckyBag.png",
+      "image_bytes": 29162
+    },
+    "event_demon": {
+      "width": 96,
+      "height": 96,
+      "source": "簡中訓練中心惡魔頭像裁切（assets/reference/equipment/cn-demon-gear-training.jpg）",
+      "image_file": "assets/sprites/ui/event_demon.png",
+      "image_bytes": 24521
+    },
+    "demonGear_demonGun": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ demon-texture-v6（依簡中訓練中心原圖重畫，generated）",
+      "image_file": "assets/sprites/ui/demonGear_demonGun.webp",
+      "image_bytes": 3052
+    },
+    "demonGear_demonArmor": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ demon-texture-v6（依簡中訓練中心原圖重畫，generated）",
+      "image_file": "assets/sprites/ui/demonGear_demonArmor.webp",
+      "image_bytes": 4092
+    },
+    "demonGear_demonBattery": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ demon-texture-v6（依簡中訓練中心原圖重畫，generated）",
+      "image_file": "assets/sprites/ui/demonGear_demonBattery.webp",
+      "image_bytes": 3184
+    },
+    "demonGear_demonBoots": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ demon-texture-v6（依簡中訓練中心原圖重畫，generated）",
+      "image_file": "assets/sprites/ui/demonGear_demonBoots.webp",
+      "image_bytes": 3454
+    },
+    "gearSeasonal_pumpkinGun": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_pumpkinGun.webp",
+      "image_bytes": 3380
+    },
+    "gearSeasonal_pumpkinArmor": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_pumpkinArmor.webp",
+      "image_bytes": 3762
+    },
+    "gearSeasonal_pumpkinBattery": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_pumpkinBattery.webp",
+      "image_bytes": 4722
+    },
+    "gearSeasonal_pumpkinBoots": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_pumpkinBoots.webp",
+      "image_bytes": 3908
+    },
+    "gearSeasonal_xmasGun": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_xmasGun.webp",
+      "image_bytes": 3074
+    },
+    "gearSeasonal_xmasArmor": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_xmasArmor.webp",
+      "image_bytes": 3980
+    },
+    "gearSeasonal_xmasBattery": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_xmasBattery.webp",
+      "image_bytes": 4388
+    },
+    "gearSeasonal_xmasBoots": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex BJ seasonal-faithful-v2 / seasonal-boots（generated；去掉自帶金框，跟其他裝備圖一樣由遊戲加框）",
+      "image_file": "assets/sprites/ui/gearSeasonal_xmasBoots.webp",
+      "image_bytes": 3280
+    },
+    "event_pumpkin": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex BJ seasonal 胸甲圖（generated）",
+      "image_file": "assets/sprites/ui/event_pumpkin.png",
+      "image_bytes": 17529
+    },
+    "event_xmas": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex BJ seasonal 胸甲圖（generated）",
+      "image_file": "assets/sprites/ui/event_xmas.png",
+      "image_bytes": 19291
+    },
+    "event_carnival": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-carnival.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AF-event-entry-enhancements/event_carnival，依遊戲原有小圖；主體與配色保留，線條為模型重建）",
+      "image_file": "assets/sprites/ui/event_carnival.png",
+      "image_bytes": 37335
+    },
+    "gearOrig_kingGun": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BO-king-original/kingGun-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_kingGun.webp",
+      "image_bytes": 9052
+    },
+    "gearOrig_kingArmor": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-kingArmor.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-kingArmor.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_kingArmor.webp",
+      "image_bytes": 13386
+    },
+    "gearOrig_kingBattery": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-kingBattery.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-kingBattery.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_kingBattery.webp",
+      "image_bytes": 11346
+    },
+    "gearOrig_kingBoots": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/gearOrig_kingBoots.webp",
+      "image_bytes": 12432
+    },
+    "carnivalGift": {
+      "width": 160,
+      "height": 160,
+      "image_file": "assets/sprites/ui/carnivalGift.webp",
+      "image_bytes": 15446
+    },
+    "item_diamondOre": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_diamondOre.webp",
+      "image_bytes": 5684
+    },
+    "item_luckyCoin": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_luckyCoin.webp",
+      "image_bytes": 6934
+    },
+    "item_energyPotion": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_energyPotion.webp",
+      "image_bytes": 9682
+    },
+    "item_speed5m": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_speed5m.webp",
+      "image_bytes": 5666
+    },
+    "item_repair5m": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_repair5m.webp",
+      "image_bytes": 5466
+    },
+    "item_dye": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_dye.webp",
+      "image_bytes": 6764
+    },
+    "item_protectBasic": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_protectBasic.webp",
+      "image_bytes": 6326
+    },
+    "item_rein": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_rein.webp",
+      "image_bytes": 8478
+    },
+    "item_glassBall": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_glassBall.webp",
+      "image_bytes": 6908
+    },
+    "item_commandAura": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_commandAura.webp",
+      "image_bytes": 6724
+    },
+    "item_glass": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_glass.webp",
+      "image_bytes": 7048
+    },
+    "item_crystalBoost": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_crystalBoost.webp",
+      "image_bytes": 6182
+    },
+    "item_protectNormal": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_protectNormal.webp",
+      "image_bytes": 5322
+    },
+    "item_rock": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_rock.webp",
+      "image_bytes": 4558
+    },
+    "item_luck15": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_luck15.webp",
+      "image_bytes": 7750
+    },
+    "item_luck25": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_luck25.webp",
+      "image_bytes": 7728
+    },
+    "item_keepLevel": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_keepLevel.webp",
+      "image_bytes": 11242
+    },
+    "item_plasticBoost": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_plasticBoost.webp",
+      "image_bytes": 5160
+    },
+    "item_bottleCap": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_bottleCap.webp",
+      "image_bytes": 11042
+    },
+    "item_nail": {
+      "width": 74,
+      "height": 74,
+      "image_file": "assets/sprites/ui/item_nail.webp",
+      "image_bytes": 6914
+    },
+    "signin_chest6": {
+      "width": 76,
+      "height": 76,
+      "image_file": "assets/sprites/ui/signin_chest6.webp",
+      "image_bytes": 1684
+    },
+    "signin_chest12": {
+      "width": 76,
+      "height": 76,
+      "image_file": "assets/sprites/ui/signin_chest12.webp",
+      "image_bytes": 1534
+    },
+    "signin_chest18": {
+      "width": 76,
+      "height": 76,
+      "image_file": "assets/sprites/ui/signin_chest18.webp",
+      "image_bytes": 1772
+    },
+    "signin_chest24": {
+      "width": 76,
+      "height": 76,
+      "image_file": "assets/sprites/ui/signin_chest24.webp",
+      "image_bytes": 1710
+    },
+    "signin_chest30": {
+      "width": 76,
+      "height": 76,
+      "image_file": "assets/sprites/ui/signin_chest30.webp",
+      "image_bytes": 1954
+    },
+    "signin_bundle": {
+      "width": 90,
+      "height": 66,
+      "image_file": "assets/sprites/ui/signin_bundle.webp",
+      "image_bytes": 2452
+    },
+    "signin_day5": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/signin_day5.webp",
+      "image_bytes": 2814
+    },
+    "alertBoss_B": {
+      "width": 154,
+      "height": 148,
+      "image_file": "assets/sprites/ui/alertBoss_B.webp",
+      "image_bytes": 8460
+    },
+    "alertBoss_S": {
+      "width": 154,
+      "height": 148,
+      "image_file": "assets/sprites/ui/alertBoss_S.webp",
+      "image_bytes": 9052
+    },
+    "alertBoss_A": {
+      "width": 154,
+      "height": 148,
+      "image_file": "assets/sprites/ui/alertBoss_A.webp",
+      "image_bytes": 9550
+    },
+    "dream_gun": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/dream_gun.webp",
+      "image_bytes": 3652
+    },
+    "dream_chest": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/dream_chest.webp",
+      "image_bytes": 2670
+    },
+    "dream_flower": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/dream_flower.webp",
+      "image_bytes": 2230
+    },
+    "event_dream": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-dream.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AG-event-entry-followup/event_dream，依遊戲原有小圖；主體與配色保留）",
+      "image_file": "assets/sprites/ui/event_dream.png",
+      "image_bytes": 25406
+    },
+    "balloon": {
+      "width": 71,
+      "height": 89,
+      "image_file": "assets/sprites/ui/balloon.png",
+      "image_bytes": 11637
+    },
+    "event_balloon": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-balloon.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AG-event-entry-followup/event_balloon，依遊戲原有小圖；主體與配色保留）",
+      "image_file": "assets/sprites/ui/event_balloon.png",
+      "image_bytes": 23801
+    },
+    "event_gem62": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-gem62.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AG-event-entry-followup/event_gem62，依遊戲原有小圖；主體與配色保留）",
+      "image_file": "assets/sprites/ui/event_gem62.png",
+      "image_bytes": 23260
+    },
+    "gemSuit_0": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/gemSuit_0.webp",
+      "image_bytes": 1836
+    },
+    "gemSuit_1": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/gemSuit_1.webp",
+      "image_bytes": 2326
+    },
+    "gemSuit_2": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/gemSuit_2.webp",
+      "image_bytes": 2310
+    },
+    "gemSuit_3": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/gemSuit_3.webp",
+      "image_bytes": 2058
+    },
+    "visit_brick": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/visit_brick.webp",
+      "image_bytes": 1692
+    },
+    "visit_crystal": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/visit_crystal.webp",
+      "image_bytes": 2252
+    },
+    "visit_exp": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/visit_exp.webp",
+      "image_bytes": 2346
+    },
+    "siege_brick": {
+      "width": 114,
+      "height": 82,
+      "image_file": "assets/sprites/ui/siege_brick.webp",
+      "image_bytes": 3778
+    },
+    "skillStat_defense": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/skillStat_defense.webp",
+      "image_bytes": 7366
+    },
+    "skillStat_damage": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/skillStat_damage.webp",
+      "image_bytes": 16918
+    },
+    "skillStat_speed": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/skillStat_speed.webp",
+      "image_bytes": 7742
+    },
+    "skillStat_hp": {
+      "width": 48,
+      "height": 48,
+      "image_file": "assets/sprites/ui/skillStat_hp.webp",
+      "image_bytes": 5386
+    },
+    "event_bless": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/event_bless.png",
+      "image_bytes": 2226
+    },
+    "metalSlot0": {
+      "width": 42,
+      "height": 43,
+      "image_file": "assets/sprites/ui/metalSlot0.webp",
+      "image_bytes": 1368
+    },
+    "metalFace0": {
+      "width": 28,
+      "height": 29,
+      "image_file": "assets/sprites/ui/metalFace0.webp",
+      "image_bytes": 794
+    },
+    "metalSlot1": {
+      "width": 42,
+      "height": 43,
+      "image_file": "assets/sprites/ui/metalSlot1.webp",
+      "image_bytes": 1794
+    },
+    "metalFace1": {
+      "width": 28,
+      "height": 29,
+      "image_file": "assets/sprites/ui/metalFace1.webp",
+      "image_bytes": 1182
+    },
+    "metalSlot2": {
+      "width": 42,
+      "height": 43,
+      "image_file": "assets/sprites/ui/metalSlot2.webp",
+      "image_bytes": 1810
+    },
+    "metalFace2": {
+      "width": 28,
+      "height": 29,
+      "image_file": "assets/sprites/ui/metalFace2.webp",
+      "image_bytes": 1118
+    },
+    "metalSlot3": {
+      "width": 42,
+      "height": 43,
+      "image_file": "assets/sprites/ui/metalSlot3.webp",
+      "image_bytes": 1702
+    },
+    "metalFace3": {
+      "width": 28,
+      "height": 29,
+      "image_file": "assets/sprites/ui/metalFace3.webp",
+      "image_bytes": 1120
+    },
+    "metalSlot4": {
+      "width": 42,
+      "height": 43,
+      "image_file": "assets/sprites/ui/metalSlot4.webp",
+      "image_bytes": 1732
+    },
+    "metalFace4": {
+      "width": 28,
+      "height": 29,
+      "image_file": "assets/sprites/ui/metalFace4.webp",
+      "image_bytes": 1084
+    },
+    "metalSlot5": {
+      "width": 42,
+      "height": 43,
+      "image_file": "assets/sprites/ui/metalSlot5.webp",
+      "image_bytes": 2212
+    },
+    "metalFace5": {
+      "width": 28,
+      "height": 29,
+      "image_file": "assets/sprites/ui/metalFace5.webp",
+      "image_bytes": 1552
+    },
+    "metalSlotEmpty": {
+      "width": 44,
+      "height": 44,
+      "image_file": "assets/sprites/ui/metalSlotEmpty.webp",
+      "image_bytes": 1418
+    },
+    "metalScene": {
+      "width": 475,
+      "height": 224,
+      "image_file": "assets/sprites/ui/metalScene.webp",
+      "image_bytes": 21356
+    },
+    "metalStart": {
+      "width": 120,
+      "height": 120,
+      "image_file": "assets/sprites/ui/metalStart.webp",
+      "image_bytes": 15056
+    },
+    "metalOrb": {
+      "width": 20,
+      "height": 20,
+      "image_file": "assets/sprites/ui/metalOrb.webp",
+      "image_bytes": 1884
+    },
+    "item_promotionScroll": {
+      "width": 74,
+      "height": 68,
+      "source": "93c7Az5wYNE 1:06 背包「士兵進階卷軸」frame crop (temporary)",
+      "image_file": "assets/sprites/ui/item_promotionScroll.webp",
+      "image_bytes": 4694
+    },
+    "item_meritMedal": {
+      "width": 74,
+      "height": 68,
+      "source": "93c7Az5wYNE 1:06 背包 frame crop (temporary)",
+      "image_file": "assets/sprites/ui/item_meritMedal.webp",
+      "image_bytes": 5708
+    },
+    "item_orderBasic": {
+      "width": 74,
+      "height": 68,
+      "source": "93c7Az5wYNE 1:30 背包 frame crop (temporary)",
+      "image_file": "assets/sprites/ui/item_orderBasic.webp",
+      "image_bytes": 6370
+    },
+    "item_orderHigh": {
+      "width": 74,
+      "height": 68,
+      "source": "93c7Az5wYNE 1:30 背包 frame crop (temporary)",
+      "image_file": "assets/sprites/ui/item_orderHigh.webp",
+      "image_bytes": 5870
+    },
+    "item_orderNormal": {
+      "width": 74,
+      "height": 68,
+      "source": "93c7Az5wYNE 1:30 背包 frame crop (temporary)",
+      "image_file": "assets/sprites/ui/item_orderNormal.webp",
+      "image_bytes": 2104
+    },
+    "quest_fight": {
+      "width": 48,
+      "height": 46,
+      "source": "yFGvVNpX5Q8 7:32.9 English base left quest rail frame crop (temporary; count badge covered by the remake badge)",
+      "image_file": "assets/sprites/ui/quest_fight.webp",
+      "image_bytes": 8498
+    },
+    "quest_soldiers": {
+      "width": 52,
+      "height": 46,
+      "source": "yFGvVNpX5Q8 7:32.9 English base left quest rail frame crop (temporary; count badge covered by the remake badge)",
+      "image_file": "assets/sprites/ui/quest_soldiers.webp",
+      "image_bytes": 4904
+    },
+    "quest_build": {
+      "width": 48,
+      "height": 46,
+      "source": "yFGvVNpX5Q8 7:32.9 English base left quest rail frame crop (temporary; count badge covered by the remake badge)",
+      "image_file": "assets/sprites/ui/quest_build.webp",
+      "image_bytes": 7464
+    },
+    "quest_upgrade": {
+      "width": 48,
+      "height": 46,
+      "source": "Codex AY (2026-11-29): cleaner redraw of the original quest-rail upgrade icon (red arrow, cyan dome tower)",
+      "image_file": "assets/sprites/ui/quest_upgrade.webp",
+      "image_bytes": 3342
+    },
+    "quest_other": {
+      "width": 48,
+      "height": 46,
+      "source": "yFGvVNpX5Q8 7:32.9 English base left quest rail frame crop (temporary; count badge covered by the remake badge)",
+      "image_file": "assets/sprites/ui/quest_other.webp",
+      "image_bytes": 14496
+    },
+    "event_oilWar": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-oilWar.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AH-event-entry-compact/event_oilWar，依遊戲原有小圖；主體與配色保留）",
+      "image_file": "assets/sprites/ui/event_oilWar.png",
+      "image_bytes": 16809
+    },
+    "event_growthFund": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-growthFund.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AH-event-entry-compact/event_growthFund，依遊戲原有小圖；主體與配色保留）",
+      "image_file": "assets/sprites/ui/event_growthFund.png",
+      "image_bytes": 19321
+    },
+    "event_fullUpgrade": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "event-fullUpgrade.png",
+      "source": "Codex 清晰化重建（generated-review/ui/AH-event-entry-compact/event_fullUpgrade，依遊戲原有小圖；主體與配色保留）",
+      "image_file": "assets/sprites/ui/event_fullUpgrade.png",
+      "image_bytes": 20653
+    },
+    "item_robotTimer4": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/item_robotTimer4.webp",
+      "image_bytes": 3064
+    },
+    "item_robotTimer6": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/item_robotTimer6.webp",
+      "image_bytes": 7610
+    },
+    "item_robotTimer10": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/item_robotTimer10.webp",
+      "image_bytes": 7618
+    },
+    "item_buildHourglass": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/item_buildHourglass.webp",
+      "image_bytes": 6402
+    },
+    "oilWell0": {
+      "width": 106,
+      "height": 96,
+      "image_file": "assets/sprites/ui/oilWell0.webp",
+      "image_bytes": 1520
+    },
+    "oilWell1": {
+      "width": 106,
+      "height": 96,
+      "image_file": "assets/sprites/ui/oilWell1.webp",
+      "image_bytes": 1350
+    },
+    "oilWell2": {
+      "width": 106,
+      "height": 96,
+      "image_file": "assets/sprites/ui/oilWell2.webp",
+      "image_bytes": 1574
+    },
+    "oilWell3": {
+      "width": 106,
+      "height": 96,
+      "image_file": "assets/sprites/ui/oilWell3.webp",
+      "image_bytes": 1960
+    },
+    "oilWell4": {
+      "width": 106,
+      "height": 88,
+      "image_file": "assets/sprites/ui/oilWell4.webp",
+      "image_bytes": 2342
+    },
+    "oilWellShield": {
+      "width": 35,
+      "height": 45,
+      "image_file": "assets/sprites/ui/oilWellShield.webp",
+      "image_bytes": 2304
+    },
+    "smithGemPlate": {
+      "width": 240,
+      "height": 306,
+      "image_file": "assets/sprites/ui/smithGemPlate.webp",
+      "image_bytes": 13928
+    },
+    "airOneDir0": {
+      "width": 32.6,
+      "height": 37.4,
+      "image_file": "assets/sprites/ui/airOneDir0.webp",
+      "image_bytes": 6418
+    },
+    "airOneDir45": {
+      "width": 39.4,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/airOneDir45.webp",
+      "image_bytes": 6566
+    },
+    "airOneDir90": {
+      "width": 31.5,
+      "height": 37.5,
+      "image_file": "assets/sprites/ui/airOneDir90.webp",
+      "image_bytes": 5388
+    },
+    "airOneDir135": {
+      "width": 37.2,
+      "height": 33.4,
+      "image_file": "assets/sprites/ui/airOneDir135.webp",
+      "image_bytes": 5554
+    },
+    "airOneDir180": {
+      "width": 35.8,
+      "height": 37.5,
+      "image_file": "assets/sprites/ui/airOneDir180.webp",
+      "image_bytes": 5214
+    },
+    "demonDir0": {
+      "width": 29.6,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir0.webp",
+      "image_bytes": 5428
+    },
+    "demonDir45": {
+      "width": 29.6,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir45.webp",
+      "image_bytes": 5220
+    },
+    "demonDir90": {
+      "width": 12.8,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir90.webp",
+      "image_bytes": 2812
+    },
+    "demonDir135": {
+      "width": 29.2,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir135.webp",
+      "image_bytes": 4846
+    },
+    "demonDir180": {
+      "width": 28.0,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir180.webp",
+      "image_bytes": 5110
+    },
+    "demonDir225": {
+      "width": 27.6,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir225.webp",
+      "image_bytes": 4782
+    },
+    "demonDir270": {
+      "width": 20.8,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/demonDir270.webp",
+      "image_bytes": 3704
+    },
+    "dancerDir_downLeft": {
+      "width": 33.2,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/dancerDir_downLeft.webp",
+      "image_bytes": 6188
+    },
+    "dancerDir_down": {
+      "width": 30.4,
+      "height": 37.6,
+      "image_file": "assets/sprites/ui/dancerDir_down.webp",
+      "image_bytes": 6238
+    },
+    "dancerDir_downRight": {
+      "width": 33.2,
+      "height": 38.0,
+      "image_file": "assets/sprites/ui/dancerDir_downRight.webp",
+      "image_bytes": 6064
+    },
+    "dancerDir_left": {
+      "width": 27.2,
+      "height": 36.8,
+      "image_file": "assets/sprites/ui/dancerDir_left.webp",
+      "image_bytes": 5002
+    },
+    "dancerDir_upLeft": {
+      "width": 31.6,
+      "height": 37.6,
+      "image_file": "assets/sprites/ui/dancerDir_upLeft.webp",
+      "image_bytes": 5358
+    },
+    "dancerDir_up": {
+      "width": 31.6,
+      "height": 37.2,
+      "image_file": "assets/sprites/ui/dancerDir_up.webp",
+      "image_bytes": 5540
+    },
+    "dancerDir_upRight": {
+      "width": 31.6,
+      "height": 37.6,
+      "image_file": "assets/sprites/ui/dancerDir_upRight.webp",
+      "image_bytes": 5498
+    },
+    "dancerDir_right": {
+      "width": 27.6,
+      "height": 37.6,
+      "image_file": "assets/sprites/ui/dancerDir_right.webp",
+      "image_bytes": 4948
+    },
+    "spiderDir_downLeft": {
+      "width": 33.6,
+      "height": 28.8,
+      "image_file": "assets/sprites/ui/spiderDir_downLeft.webp",
+      "image_bytes": 4156
+    },
+    "spiderDir_down": {
+      "width": 31.2,
+      "height": 28.8,
+      "image_file": "assets/sprites/ui/spiderDir_down.webp",
+      "image_bytes": 4132
+    },
+    "spiderDir_downRight": {
+      "width": 33.2,
+      "height": 28.8,
+      "image_file": "assets/sprites/ui/spiderDir_downRight.webp",
+      "image_bytes": 4066
+    },
+    "spiderDir_left": {
+      "width": 28.4,
+      "height": 28.4,
+      "image_file": "assets/sprites/ui/spiderDir_left.webp",
+      "image_bytes": 3466
+    },
+    "spiderDir_upLeft": {
+      "width": 33.2,
+      "height": 30.0,
+      "image_file": "assets/sprites/ui/spiderDir_upLeft.webp",
+      "image_bytes": 3964
+    },
+    "spiderDir_up": {
+      "width": 31.6,
+      "height": 30.0,
+      "image_file": "assets/sprites/ui/spiderDir_up.webp",
+      "image_bytes": 3736
+    },
+    "spiderDir_upRight": {
+      "width": 33.2,
+      "height": 30.0,
+      "image_file": "assets/sprites/ui/spiderDir_upRight.webp",
+      "image_bytes": 3922
+    },
+    "spiderDir_right": {
+      "width": 30.0,
+      "height": 29.6,
+      "image_file": "assets/sprites/ui/spiderDir_right.webp",
+      "image_bytes": 3626
+    },
+    "burstDir_downLeft": {
+      "width": 30.0,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/burstDir_downLeft.webp",
+      "image_bytes": 4216
+    },
+    "burstDir_down": {
+      "width": 29.2,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/burstDir_down.webp",
+      "image_bytes": 4154
+    },
+    "burstDir_downRight": {
+      "width": 29.6,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/burstDir_downRight.webp",
+      "image_bytes": 4050
+    },
+    "burstDir_left": {
+      "width": 25.6,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/burstDir_left.webp",
+      "image_bytes": 3666
+    },
+    "burstDir_upLeft": {
+      "width": 29.2,
+      "height": 30.8,
+      "image_file": "assets/sprites/ui/burstDir_upLeft.webp",
+      "image_bytes": 3616
+    },
+    "burstDir_up": {
+      "width": 29.2,
+      "height": 29.6,
+      "image_file": "assets/sprites/ui/burstDir_up.webp",
+      "image_bytes": 3446
+    },
+    "burstDir_upRight": {
+      "width": 29.2,
+      "height": 30.4,
+      "image_file": "assets/sprites/ui/burstDir_upRight.webp",
+      "image_bytes": 3606
+    },
+    "burstDir_right": {
+      "width": 24.8,
+      "height": 30.8,
+      "image_file": "assets/sprites/ui/burstDir_right.webp",
+      "image_bytes": 3586
+    },
+    "ironmanDir_downLeft": {
+      "width": 30.0,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/ironmanDir_downLeft.webp",
+      "image_bytes": 4556
+    },
+    "ironmanDir_down": {
+      "width": 29.6,
+      "height": 30.4,
+      "image_file": "assets/sprites/ui/ironmanDir_down.webp",
+      "image_bytes": 4448
+    },
+    "ironmanDir_downRight": {
+      "width": 28.4,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/ironmanDir_downRight.webp",
+      "image_bytes": 4338
+    },
+    "ironmanDir_left": {
+      "width": 23.2,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/ironmanDir_left.webp",
+      "image_bytes": 3372
+    },
+    "ironmanDir_upLeft": {
+      "width": 26.8,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/ironmanDir_upLeft.webp",
+      "image_bytes": 4028
+    },
+    "ironmanDir_up": {
+      "width": 28.4,
+      "height": 30.8,
+      "image_file": "assets/sprites/ui/ironmanDir_up.webp",
+      "image_bytes": 3944
+    },
+    "ironmanDir_upRight": {
+      "width": 25.6,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/ironmanDir_upRight.webp",
+      "image_bytes": 3904
+    },
+    "ironmanDir_right": {
+      "width": 23.2,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/ironmanDir_right.webp",
+      "image_bytes": 3310
+    },
+    "hulkDir_downLeft": {
+      "width": 36.4,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/hulkDir_downLeft.webp",
+      "image_bytes": 5030
+    },
+    "hulkDir_down": {
+      "width": 30.4,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/hulkDir_down.webp",
+      "image_bytes": 3926
+    },
+    "hulkDir_downRight": {
+      "width": 35.2,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/hulkDir_downRight.webp",
+      "image_bytes": 4844
+    },
+    "hulkDir_left": {
+      "width": 32.8,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/hulkDir_left.webp",
+      "image_bytes": 4472
+    },
+    "hulkDir_upLeft": {
+      "width": 35.6,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/hulkDir_upLeft.webp",
+      "image_bytes": 4732
+    },
+    "hulkDir_up": {
+      "width": 30.0,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/hulkDir_up.webp",
+      "image_bytes": 3676
+    },
+    "hulkDir_upRight": {
+      "width": 35.6,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/hulkDir_upRight.webp",
+      "image_bytes": 4568
+    },
+    "hulkDir_right": {
+      "width": 33.2,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/hulkDir_right.webp",
+      "image_bytes": 4534
+    },
+    "hunterDir_downLeft": {
+      "width": 22.0,
+      "height": 33.2,
+      "image_file": "assets/sprites/ui/hunterDir_downLeft.webp",
+      "image_bytes": 4054
+    },
+    "hunterDir_down": {
+      "width": 24.0,
+      "height": 33.2,
+      "image_file": "assets/sprites/ui/hunterDir_down.webp",
+      "image_bytes": 4332
+    },
+    "hunterDir_downRight": {
+      "width": 22.0,
+      "height": 33.2,
+      "image_file": "assets/sprites/ui/hunterDir_downRight.webp",
+      "image_bytes": 4068
+    },
+    "hunterDir_left": {
+      "width": 13.6,
+      "height": 33.2,
+      "image_file": "assets/sprites/ui/hunterDir_left.webp",
+      "image_bytes": 2920
+    },
+    "hunterDir_upLeft": {
+      "width": 19.2,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/hunterDir_upLeft.webp",
+      "image_bytes": 3408
+    },
+    "hunterDir_up": {
+      "width": 23.6,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/hunterDir_up.webp",
+      "image_bytes": 4236
+    },
+    "hunterDir_upRight": {
+      "width": 19.2,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/hunterDir_upRight.webp",
+      "image_bytes": 3414
+    },
+    "hunterDir_right": {
+      "width": 13.2,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/hunterDir_right.webp",
+      "image_bytes": 2828
+    },
+    "beetleDir_downLeft": {
+      "width": 36.4,
+      "height": 23.2,
+      "image_file": "assets/sprites/ui/beetleDir_downLeft.webp",
+      "image_bytes": 3626
+    },
+    "beetleDir_down": {
+      "width": 34.0,
+      "height": 23.2,
+      "image_file": "assets/sprites/ui/beetleDir_down.webp",
+      "image_bytes": 3428
+    },
+    "beetleDir_downRight": {
+      "width": 36.4,
+      "height": 22.8,
+      "image_file": "assets/sprites/ui/beetleDir_downRight.webp",
+      "image_bytes": 3528
+    },
+    "beetleDir_left": {
+      "width": 38.4,
+      "height": 22.8,
+      "image_file": "assets/sprites/ui/beetleDir_left.webp",
+      "image_bytes": 3398
+    },
+    "beetleDir_upLeft": {
+      "width": 36.4,
+      "height": 24.0,
+      "image_file": "assets/sprites/ui/beetleDir_upLeft.webp",
+      "image_bytes": 3500
+    },
+    "beetleDir_up": {
+      "width": 33.2,
+      "height": 24.0,
+      "image_file": "assets/sprites/ui/beetleDir_up.webp",
+      "image_bytes": 2828
+    },
+    "beetleDir_upRight": {
+      "width": 36.4,
+      "height": 24.0,
+      "image_file": "assets/sprites/ui/beetleDir_upRight.webp",
+      "image_bytes": 3450
+    },
+    "beetleDir_right": {
+      "width": 38.0,
+      "height": 24.0,
+      "image_file": "assets/sprites/ui/beetleDir_right.webp",
+      "image_bytes": 3426
+    },
+    "cyclopsDir_downLeft": {
+      "width": 36.8,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/cyclopsDir_downLeft.webp",
+      "image_bytes": 5566
+    },
+    "cyclopsDir_down": {
+      "width": 34.0,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/cyclopsDir_down.webp",
+      "image_bytes": 5468
+    },
+    "cyclopsDir_downRight": {
+      "width": 36.8,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/cyclopsDir_downRight.webp",
+      "image_bytes": 5472
+    },
+    "cyclopsDir_left": {
+      "width": 31.2,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/cyclopsDir_left.webp",
+      "image_bytes": 4370
+    },
+    "cyclopsDir_upLeft": {
+      "width": 35.6,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/cyclopsDir_upLeft.webp",
+      "image_bytes": 5106
+    },
+    "cyclopsDir_up": {
+      "width": 34.0,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/cyclopsDir_up.webp",
+      "image_bytes": 4832
+    },
+    "cyclopsDir_upRight": {
+      "width": 36.0,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/cyclopsDir_upRight.webp",
+      "image_bytes": 5250
+    },
+    "cyclopsDir_right": {
+      "width": 30.8,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/cyclopsDir_right.webp",
+      "image_bytes": 4496
+    },
+    "destroyerDir_downLeft": {
+      "width": 24.0,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/destroyerDir_downLeft.webp",
+      "image_bytes": 3644
+    },
+    "destroyerDir_down": {
+      "width": 24.0,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/destroyerDir_down.webp",
+      "image_bytes": 3372
+    },
+    "destroyerDir_downRight": {
+      "width": 23.2,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/destroyerDir_downRight.webp",
+      "image_bytes": 3538
+    },
+    "destroyerDir_left": {
+      "width": 20.0,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/destroyerDir_left.webp",
+      "image_bytes": 3124
+    },
+    "destroyerDir_upLeft": {
+      "width": 23.6,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/destroyerDir_upLeft.webp",
+      "image_bytes": 3532
+    },
+    "destroyerDir_up": {
+      "width": 24.0,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/destroyerDir_up.webp",
+      "image_bytes": 3224
+    },
+    "destroyerDir_upRight": {
+      "width": 23.6,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/destroyerDir_upRight.webp",
+      "image_bytes": 3358
+    },
+    "destroyerDir_right": {
+      "width": 19.2,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/destroyerDir_right.webp",
+      "image_bytes": 3142
+    },
+    "impDir_downLeft": {
+      "width": 25.6,
+      "height": 25.6,
+      "image_file": "assets/sprites/ui/impDir_downLeft.webp",
+      "image_bytes": 3726
+    },
+    "impDir_down": {
+      "width": 26.0,
+      "height": 26.0,
+      "image_file": "assets/sprites/ui/impDir_down.webp",
+      "image_bytes": 3992
+    },
+    "impDir_downRight": {
+      "width": 24.4,
+      "height": 25.6,
+      "image_file": "assets/sprites/ui/impDir_downRight.webp",
+      "image_bytes": 3592
+    },
+    "impDir_left": {
+      "width": 20.0,
+      "height": 26.0,
+      "image_file": "assets/sprites/ui/impDir_left.webp",
+      "image_bytes": 3172
+    },
+    "impDir_upLeft": {
+      "width": 24.8,
+      "height": 25.6,
+      "image_file": "assets/sprites/ui/impDir_upLeft.webp",
+      "image_bytes": 3336
+    },
+    "impDir_up": {
+      "width": 26.4,
+      "height": 26.0,
+      "image_file": "assets/sprites/ui/impDir_up.webp",
+      "image_bytes": 3802
+    },
+    "impDir_upRight": {
+      "width": 22.8,
+      "height": 26.0,
+      "image_file": "assets/sprites/ui/impDir_upRight.webp",
+      "image_bytes": 3364
+    },
+    "impDir_right": {
+      "width": 19.2,
+      "height": 25.6,
+      "image_file": "assets/sprites/ui/impDir_right.webp",
+      "image_bytes": 2996
+    },
+    "zealotDir_downLeft": {
+      "width": 20.8,
+      "height": 29.6,
+      "image_file": "assets/sprites/ui/zealotDir_downLeft.webp",
+      "image_bytes": 3394
+    },
+    "zealotDir_down": {
+      "width": 20.0,
+      "height": 29.6,
+      "image_file": "assets/sprites/ui/zealotDir_down.webp",
+      "image_bytes": 3430
+    },
+    "zealotDir_downRight": {
+      "width": 20.8,
+      "height": 29.6,
+      "image_file": "assets/sprites/ui/zealotDir_downRight.webp",
+      "image_bytes": 3352
+    },
+    "zealotDir_left": {
+      "width": 21.6,
+      "height": 30.0,
+      "image_file": "assets/sprites/ui/zealotDir_left.webp",
+      "image_bytes": 3262
+    },
+    "zealotDir_upLeft": {
+      "width": 20.0,
+      "height": 28.4,
+      "image_file": "assets/sprites/ui/zealotDir_upLeft.webp",
+      "image_bytes": 3064
+    },
+    "zealotDir_up": {
+      "width": 19.6,
+      "height": 28.8,
+      "image_file": "assets/sprites/ui/zealotDir_up.webp",
+      "image_bytes": 3094
+    },
+    "zealotDir_upRight": {
+      "width": 20.4,
+      "height": 28.8,
+      "image_file": "assets/sprites/ui/zealotDir_upRight.webp",
+      "image_bytes": 3146
+    },
+    "zealotDir_right": {
+      "width": 20.4,
+      "height": 28.4,
+      "image_file": "assets/sprites/ui/zealotDir_right.webp",
+      "image_bytes": 3100
+    },
+    "goldbeetleDir_downLeft": {
+      "width": 29.6,
+      "height": 33.2,
+      "image_file": "assets/sprites/ui/goldbeetleDir_downLeft.webp",
+      "image_bytes": 4130
+    },
+    "goldbeetleDir_down": {
+      "width": 22.8,
+      "height": 33.6,
+      "image_file": "assets/sprites/ui/goldbeetleDir_down.webp",
+      "image_bytes": 3460
+    },
+    "goldbeetleDir_downRight": {
+      "width": 29.6,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/goldbeetleDir_downRight.webp",
+      "image_bytes": 4066
+    },
+    "goldbeetleDir_left": {
+      "width": 30.4,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/goldbeetleDir_left.webp",
+      "image_bytes": 4362
+    },
+    "goldbeetleDir_upLeft": {
+      "width": 27.6,
+      "height": 33.2,
+      "image_file": "assets/sprites/ui/goldbeetleDir_upLeft.webp",
+      "image_bytes": 3876
+    },
+    "goldbeetleDir_up": {
+      "width": 22.8,
+      "height": 34.0,
+      "image_file": "assets/sprites/ui/goldbeetleDir_up.webp",
+      "image_bytes": 3532
+    },
+    "goldbeetleDir_upRight": {
+      "width": 27.2,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/goldbeetleDir_upRight.webp",
+      "image_bytes": 3832
+    },
+    "goldbeetleDir_right": {
+      "width": 29.6,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/goldbeetleDir_right.webp",
+      "image_bytes": 4136
+    },
+    "heavyDir_downLeft": {
+      "width": 35.2,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/heavyDir_downLeft.webp",
+      "image_bytes": 5520
+    },
+    "heavyDir_down": {
+      "width": 32.8,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/heavyDir_down.webp",
+      "image_bytes": 5664
+    },
+    "heavyDir_downRight": {
+      "width": 34.4,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/heavyDir_downRight.webp",
+      "image_bytes": 5124
+    },
+    "heavyDir_left": {
+      "width": 31.2,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/heavyDir_left.webp",
+      "image_bytes": 4242
+    },
+    "heavyDir_upLeft": {
+      "width": 33.2,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/heavyDir_upLeft.webp",
+      "image_bytes": 4488
+    },
+    "heavyDir_up": {
+      "width": 32.4,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/heavyDir_up.webp",
+      "image_bytes": 4054
+    },
+    "heavyDir_upRight": {
+      "width": 32.4,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/heavyDir_upRight.webp",
+      "image_bytes": 4526
+    },
+    "heavyDir_right": {
+      "width": 30.0,
+      "height": 30.0,
+      "image_file": "assets/sprites/ui/heavyDir_right.webp",
+      "image_bytes": 3902
+    },
+    "shieldDir_downLeft": {
+      "width": 32.8,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/shieldDir_downLeft.webp",
+      "image_bytes": 4724
+    },
+    "shieldDir_down": {
+      "width": 30.8,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/shieldDir_down.webp",
+      "image_bytes": 4414
+    },
+    "shieldDir_downRight": {
+      "width": 32.0,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/shieldDir_downRight.webp",
+      "image_bytes": 4702
+    },
+    "shieldDir_left": {
+      "width": 25.6,
+      "height": 32.8,
+      "image_file": "assets/sprites/ui/shieldDir_left.webp",
+      "image_bytes": 3482
+    },
+    "shieldDir_upLeft": {
+      "width": 30.8,
+      "height": 30.8,
+      "image_file": "assets/sprites/ui/shieldDir_upLeft.webp",
+      "image_bytes": 4046
+    },
+    "shieldDir_up": {
+      "width": 31.6,
+      "height": 30.8,
+      "image_file": "assets/sprites/ui/shieldDir_up.webp",
+      "image_bytes": 3926
+    },
+    "shieldDir_upRight": {
+      "width": 31.2,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/shieldDir_upRight.webp",
+      "image_bytes": 4144
+    },
+    "shieldDir_right": {
+      "width": 25.6,
+      "height": 31.6,
+      "image_file": "assets/sprites/ui/shieldDir_right.webp",
+      "image_bytes": 3318
+    },
+    "rockbeastDir_downLeft": {
+      "width": 28.0,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/rockbeastDir_downLeft.webp",
+      "image_bytes": 4552
+    },
+    "rockbeastDir_down": {
+      "width": 26.4,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/rockbeastDir_down.webp",
+      "image_bytes": 4312
+    },
+    "rockbeastDir_downRight": {
+      "width": 28.8,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/rockbeastDir_downRight.webp",
+      "image_bytes": 4540
+    },
+    "rockbeastDir_left": {
+      "width": 25.2,
+      "height": 32.0,
+      "image_file": "assets/sprites/ui/rockbeastDir_left.webp",
+      "image_bytes": 3722
+    },
+    "rockbeastDir_upLeft": {
+      "width": 27.6,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/rockbeastDir_upLeft.webp",
+      "image_bytes": 4342
+    },
+    "rockbeastDir_up": {
+      "width": 25.2,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/rockbeastDir_up.webp",
+      "image_bytes": 3718
+    },
+    "rockbeastDir_upRight": {
+      "width": 28.0,
+      "height": 31.2,
+      "image_file": "assets/sprites/ui/rockbeastDir_upRight.webp",
+      "image_bytes": 4288
+    },
+    "rockbeastDir_right": {
+      "width": 24.0,
+      "height": 30.8,
+      "image_file": "assets/sprites/ui/rockbeastDir_right.webp",
+      "image_bytes": 3606
+    },
+    "gearOrig_angelGun": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/angelGun-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_angelGun.webp",
+      "image_bytes": 5524
+    },
+    "gearOrig_angelArmor": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/angelArmor-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_angelArmor.webp",
+      "image_bytes": 5150
+    },
+    "gearOrig_angelBattery": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/angelBattery-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_angelBattery.webp",
+      "image_bytes": 6428
+    },
+    "gearOrig_angelBoots": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/angelBoots-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_angelBoots.webp",
+      "image_bytes": 5046
+    },
+    "gearOrig_dragonGun": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BW-dragon-drum-proportions/candidate-v2-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearOrig_dragonGun.webp",
+      "image_bytes": 5750
+    },
+    "gearOrig_dragonArmor": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-dragonArmor.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-dragonArmor.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_dragonArmor.webp",
+      "image_bytes": 11620
+    },
+    "gearOrig_dragonBattery": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-dragonBattery.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-dragonBattery.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_dragonBattery.webp",
+      "image_bytes": 13322
+    },
+    "gearOrig_dragonBoots": {
+      "width": 160,
+      "height": 160,
+      "previousFile": "gear-orig-dragonBoots.webp",
+      "source": "Codex 清理重繪（generated-review/ui/I-gear-icons/gear-orig-dragonBoots-v2.png，2026-11-25 採用）：依原圖造型與配色重建高清；圓角由 Claude 加透明遮罩（邊緣雜點被圓角裁掉）",
+      "image_file": "assets/sprites/ui/gearOrig_dragonBoots.webp",
+      "image_bytes": 11020
+    },
+    "skillHeavyTenacity": {
+      "width": 136,
+      "height": 136,
+      "previousFile": "skill-heavy-tenacity.webp",
+      "source": "Codex 依原版低解析金盾清晰化（generated-review/ui/AK-tenacity-faithful；細節推定）",
+      "image_file": "assets/sprites/ui/skillHeavyTenacity.webp",
+      "image_bytes": 5772
+    },
+    "goldCoin": {
+      "width": 96,
+      "height": 96,
+      "previousFile": "gold-coin-flat.webp",
+      "source": "Codex 依原圖重繪（generated-review/ui/A-gold-coin/coin-source-v1.png；原版笑臉金幣，使用者 2026-11-23 要求重做）",
+      "image_file": "assets/sprites/ui/goldCoin.webp",
+      "image_bytes": 10294
+    },
+    "item_commandBook": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-commandBook.png；原版中級指揮書圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_commandBook.webp",
+      "image_bytes": 7066
+    },
+    "item_attackTimer": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-attackTimer.png，2026-11-25 採用；原版圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_attackTimer.webp",
+      "image_bytes": 2834
+    },
+    "item_defenseTimer": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-defenseTimer.png，2026-11-25 採用；原版圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_defenseTimer.webp",
+      "image_bytes": 3152
+    },
+    "item_goldStatue": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-goldStatue.png，2026-11-25 採用；原版圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_goldStatue.webp",
+      "image_bytes": 3230
+    },
+    "item_luckStone": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-luckStone.png，2026-11-25 採用；原版圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_luckStone.webp",
+      "image_bytes": 3118
+    },
+    "item_oilBoost": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-oilBoost.png，2026-11-25 採用；原版圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_oilBoost.webp",
+      "image_bytes": 2672
+    },
+    "item_towerEnergy": {
+      "width": 74,
+      "height": 74,
+      "source": "Codex 依需求新畫（generated-review/ui/F-bag-items/item-towerEnergy.png，2026-11-25 採用；原版圖示未找到，造型為新設計）",
+      "image_file": "assets/sprites/ui/item_towerEnergy.webp",
+      "image_bytes": 3078
+    },
+    "event_deep": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 依需求新畫（generated-review/ui/G-events/event-deep.png，2026-11-25 採用；原版入口圖未確認，新設計）",
+      "image_file": "assets/sprites/ui/event_deep.png",
+      "image_bytes": 12530
+    },
+    "event_upgradeRewards": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 依需求新畫（generated-review/ui/G-events/event-upgradeRewards.png，2026-11-25 採用；原版入口圖未確認，新設計）",
+      "image_file": "assets/sprites/ui/event_upgradeRewards.png",
+      "image_bytes": 20012
+    },
+    "bf_map_coast": {
+      "width": 792,
+      "height": 497,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/map-coast-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_map_coast.webp",
+      "image_bytes": 39282
+    },
+    "bf_map_desert": {
+      "width": 792,
+      "height": 497,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/map-desert-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_map_desert.webp",
+      "image_bytes": 65438
+    },
+    "bf_map_snow": {
+      "width": 792,
+      "height": 497,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/map-snow-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_map_snow.webp",
+      "image_bytes": 87230
+    },
+    "bf_node_unlocked": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/node-unlocked-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_node_unlocked.png",
+      "image_bytes": 13830
+    },
+    "bf_node_selected": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/node-selected-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_node_selected.png",
+      "image_bytes": 14078
+    },
+    "bf_node_locked": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/node-locked-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_node_locked.png",
+      "image_bytes": 11738
+    },
+    "bf_arrow_orange": {
+      "width": 150,
+      "height": 138,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/route-arrow-orange-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_arrow_orange.png",
+      "image_bytes": 8465
+    },
+    "bf_arrow_green": {
+      "width": 150,
+      "height": 138,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/route-arrow-green-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_arrow_green.png",
+      "image_bytes": 7902
+    },
+    "bf_arrow_brown": {
+      "width": 150,
+      "height": 138,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/route-arrow-brown-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_arrow_brown.png",
+      "image_bytes": 8445
+    },
+    "bf_avatar": {
+      "width": 80,
+      "height": 80,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/avatar-default-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_avatar.png",
+      "image_bytes": 4860
+    },
+    "bf_energy_plus": {
+      "width": 48,
+      "height": 48,
+      "source": "Codex 依需求新畫（generated-review/ui/M-battlefield-map/energy-plus-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_energy_plus.png",
+      "image_bytes": 3233
+    },
+    "bf_energy_frame": {
+      "width": 300,
+      "height": 24,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/energy-frame-v2.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_energy_frame.png",
+      "image_bytes": 4444
+    },
+    "bf_energy_fill": {
+      "width": 300,
+      "height": 24,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/energy-fill-v2.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_energy_fill.png",
+      "image_bytes": 3108
+    },
+    "bf_energy_lightning": {
+      "width": 56,
+      "height": 56,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/energy-lightning-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_energy_lightning.png",
+      "image_bytes": 4025
+    },
+    "bf_countdown": {
+      "width": 180,
+      "height": 30,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/countdown-label-v2.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bf_countdown.png",
+      "image_bytes": 4256
+    },
+    "dc_shield_active": {
+      "width": 110,
+      "height": 104,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/shield-active-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_shield_active.png",
+      "image_bytes": 18091
+    },
+    "dc_shield_cleared": {
+      "width": 110,
+      "height": 104,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/shield-cleared-v2.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_shield_cleared.png",
+      "image_bytes": 18756
+    },
+    "dc_shield_locked": {
+      "width": 110,
+      "height": 104,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/shield-locked-v2.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_shield_locked.png",
+      "image_bytes": 17924
+    },
+    "dc_button_active": {
+      "width": 240,
+      "height": 40,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/button-active-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_button_active.png",
+      "image_bytes": 7600
+    },
+    "dc_button_pressed": {
+      "width": 240,
+      "height": 40,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/button-pressed-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_button_pressed.png",
+      "image_bytes": 6856
+    },
+    "dc_button_disabled": {
+      "width": 240,
+      "height": 40,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/button-disabled-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_button_disabled.png",
+      "image_bytes": 7594
+    },
+    "dc_arrow_left": {
+      "width": 56,
+      "height": 56,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/arrow-left-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_arrow_left.png",
+      "image_bytes": 4078
+    },
+    "dc_arrow_right": {
+      "width": 56,
+      "height": 56,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/arrow-right-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_arrow_right.png",
+      "image_bytes": 3774
+    },
+    "dc_arrow_left_pressed": {
+      "width": 56,
+      "height": 56,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/arrow-left-pressed-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_arrow_left_pressed.png",
+      "image_bytes": 4106
+    },
+    "dc_arrow_right_pressed": {
+      "width": 56,
+      "height": 56,
+      "source": "Codex 依需求新畫（generated-review/ui/O-defense-challenge/arrow-right-pressed-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/dc_arrow_right_pressed.png",
+      "image_bytes": 4040
+    },
+    "bl_row": {
+      "width": 600,
+      "height": 40,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/row-background-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_row.png",
+      "image_bytes": 9390
+    },
+    "bl_avatar_frame": {
+      "width": 48,
+      "height": 48,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/avatar-frame-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_avatar_frame.png",
+      "image_bytes": 2808
+    },
+    "bl_check_on": {
+      "width": 28,
+      "height": 28,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/checkbox-checked-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_check_on.png",
+      "image_bytes": 1322
+    },
+    "bl_check_off": {
+      "width": 28,
+      "height": 28,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/checkbox-empty-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_check_off.png",
+      "image_bytes": 722
+    },
+    "bl_icon_attack": {
+      "width": 36,
+      "height": 36,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/icon-attack-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_icon_attack.png",
+      "image_bytes": 2366
+    },
+    "bl_icon_scout": {
+      "width": 36,
+      "height": 36,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/icon-scout-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_icon_scout.png",
+      "image_bytes": 2635
+    },
+    "bl_icon_message": {
+      "width": 36,
+      "height": 36,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/icon-message-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_icon_message.png",
+      "image_bytes": 2116
+    },
+    "bl_refresh": {
+      "width": 150,
+      "height": 50,
+      "source": "Codex 依需求新畫（generated-review/ui/P-battle-list/refresh-button-v1.png，2026-11-25 採用；原版戰場頁／防守挑戰頁風格重建）",
+      "image_file": "assets/sprites/ui/bl_refresh.png",
+      "image_bytes": 8571
+    },
+    "skillOrig_antiBomb": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_antiBomb.webp",
+      "image_bytes": 6902
+    },
+    "skillOrig_antiMine": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_antiMine.webp",
+      "image_bytes": 6106
+    },
+    "skillOrig_blastLore": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_blastLore.webp",
+      "image_bytes": 7450
+    },
+    "terrainDesert": {
+      "width": 512,
+      "height": 512,
+      "image_file": "assets/sprites/ui/terrainDesert.webp",
+      "image_bytes": 40662
+    },
+    "terrainMetal": {
+      "width": 512,
+      "height": 512,
+      "image_file": "assets/sprites/ui/terrainMetal.webp",
+      "image_bytes": 34930
+    },
+    "terrainPlanet": {
+      "width": 512,
+      "height": 512,
+      "image_file": "assets/sprites/ui/terrainPlanet.webp",
+      "image_bytes": 52060
+    },
+    "shardBox_spring": {
+      "width": 256,
+      "height": 256,
+      "source": "the set's four gear icons in a 2×2 grid (user 2026-12-08 21:36)",
+      "image_file": "assets/sprites/ui/shardBox_spring.webp",
+      "image_bytes": 16798
+    },
+    "shardBox_angel": {
+      "width": 256,
+      "height": 256,
+      "source": "the set's four gear icons in a 2×2 grid (user 2026-12-08 21:36)",
+      "image_file": "assets/sprites/ui/shardBox_angel.webp",
+      "image_bytes": 15216
+    },
+    "shardBox_dragon": {
+      "width": 256,
+      "height": 256,
+      "source": "the set's four gear icons in a 2×2 grid (user 2026-12-08 21:36)",
+      "image_file": "assets/sprites/ui/shardBox_dragon.webp",
+      "image_bytes": 26826
+    },
+    "shardBox_pumpkin": {
+      "width": 256,
+      "height": 256,
+      "source": "the set's four gear icons in a 2×2 grid (user 2026-12-08 21:36)",
+      "image_file": "assets/sprites/ui/shardBox_pumpkin.webp",
+      "image_bytes": 14624
+    },
+    "shardBox_king": {
+      "width": 256,
+      "height": 256,
+      "source": "the set's four gear icons in a 2×2 grid (user 2026-12-08 21:36)",
+      "image_file": "assets/sprites/ui/shardBox_king.webp",
+      "image_bytes": 26868
+    },
+    "gemBox": {
+      "width": 256,
+      "height": 256,
+      "image_file": "assets/sprites/ui/gemBox.webp",
+      "image_bytes": 16040
+    },
+    "eventThanks": {
+      "width": 128,
+      "height": 128,
+      "source": "黃金功夫熊貓雕像 cropped (感恩回饋 icon)",
+      "image_file": "assets/sprites/ui/eventThanks.webp",
+      "image_bytes": 7238
+    },
+    "skillOrig_dualHeal": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_dualHeal.webp",
+      "image_bytes": 3344
+    },
+    "skillOrig_bounce": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_bounce.webp",
+      "image_bytes": 4350
+    },
+    "skillOrig_chain": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_chain.webp",
+      "image_bytes": 6560
+    },
+    "skillOrig_cruise": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_cruise.webp",
+      "image_bytes": 4972
+    },
+    "skillOrig_evade": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_evade.webp",
+      "image_bytes": 5728
+    },
+    "skillOrig_focus": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_focus.webp",
+      "image_bytes": 5722
+    },
+    "skillOrig_grit": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_grit.webp",
+      "image_bytes": 7238
+    },
+    "skillOrig_production": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_production.webp",
+      "image_bytes": 6702
+    },
+    "skillOrig_selfDestruct": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_selfDestruct.webp",
+      "image_bytes": 8548
+    },
+    "skillOrig_split": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_split.webp",
+      "image_bytes": 4470
+    },
+    "skillOrig_stealth": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_stealth.webp",
+      "image_bytes": 4230
+    },
+    "skillOrig_strike": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_strike.webp",
+      "image_bytes": 6562
+    },
+    "skillOrig_wallBreaker": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/skillOrig_wallBreaker.webp",
+      "image_bytes": 6808
+    },
+    "workerBusy": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/workerBusy.webp",
+      "image_bytes": 4912
+    },
+    "workerIdle": {
+      "width": 96,
+      "height": 96,
+      "image_file": "assets/sprites/ui/workerIdle.webp",
+      "image_bytes": 4580
+    },
+    "workerBuy": {
+      "width": 108,
+      "height": 79,
+      "image_file": "assets/sprites/ui/workerBuy.webp",
+      "image_bytes": 2166
+    },
+    "buildCard": {
+      "width": 200,
+      "height": 277,
+      "image_file": "assets/sprites/ui/buildCard.webp",
+      "image_bytes": 796
+    },
+    "pageArrowLeft": {
+      "width": 64,
+      "height": 58,
+      "image_file": "assets/sprites/ui/pageArrowLeft.webp",
+      "image_bytes": 1138
+    },
+    "pageArrowRight": {
+      "width": 64,
+      "height": 58,
+      "image_file": "assets/sprites/ui/pageArrowRight.webp",
+      "image_bytes": 1058
+    },
+    "productionSocketLocked": {
+      "width": 128,
+      "height": 132,
+      "image_file": "assets/sprites/ui/productionSocketLocked.webp",
+      "image_bytes": 5374
+    },
+    "gearSpringBoots": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/springBoots-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearSpringBoots.webp",
+      "image_bytes": 5248
+    },
+    "gearSpringGun": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/springGun-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearSpringGun.webp",
+      "image_bytes": 6660
+    },
+    "gearSpringArmor": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/springArmor-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearSpringArmor.webp",
+      "image_bytes": 6324
+    },
+    "guildTech_brick": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_brick.webp",
+      "image_bytes": 4430
+    },
+    "guildTech_screw": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_screw.webp",
+      "image_bytes": 4034
+    },
+    "guildTech_crystal": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_crystal.webp",
+      "image_bytes": 5260
+    },
+    "guildTech_plastic": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_plastic.webp",
+      "image_bytes": 4274
+    },
+    "guildTech_level": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_level.webp",
+      "image_bytes": 4802
+    },
+    "guildTech_towerAttack": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_towerAttack.webp",
+      "image_bytes": 3542
+    },
+    "guildTech_towerDefense": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_towerDefense.webp",
+      "image_bytes": 3386
+    },
+    "guildTech_merit": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_merit.webp",
+      "image_bytes": 4688
+    },
+    "guildTech_soul": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_soul.webp",
+      "image_bytes": 4848
+    },
+    "guildTech_forge": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_forge.webp",
+      "image_bytes": 4958
+    },
+    "guildTech_attack": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_attack.webp",
+      "image_bytes": 4984
+    },
+    "guildTech_hp": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_hp.webp",
+      "image_bytes": 4670
+    },
+    "guildTech_speed": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_speed.webp",
+      "image_bytes": 6430
+    },
+    "guildTech_defense": {
+      "width": 128,
+      "height": 128,
+      "image_file": "assets/sprites/ui/guildTech_defense.webp",
+      "image_bytes": 5348
+    },
+    "gearSpringBattery": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/springBattery-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearSpringBattery.webp",
+      "image_bytes": 6642
+    },
+    "heroCrystal_green": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/AA-hero-crystals/hero-crystal-green.png，使用者 2026-11-25 13:44 要求，照小飛俠改造頁截圖的水晶造型做五色）",
+      "image_file": "assets/sprites/ui/heroCrystal_green.webp",
+      "image_bytes": 5432
+    },
+    "heroCrystal_blue": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/AA-hero-crystals/hero-crystal-blue.png，使用者 2026-11-25 13:44 要求，照小飛俠改造頁截圖的水晶造型做五色）",
+      "image_file": "assets/sprites/ui/heroCrystal_blue.webp",
+      "image_bytes": 5528
+    },
+    "heroCrystal_purple": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/AA-hero-crystals/hero-crystal-purple.png，使用者 2026-11-25 13:44 要求，照小飛俠改造頁截圖的水晶造型做五色）",
+      "image_file": "assets/sprites/ui/heroCrystal_purple.webp",
+      "image_bytes": 5130
+    },
+    "heroCrystal_orange": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/AA-hero-crystals/hero-crystal-orange.png，使用者 2026-11-25 13:44 要求，照小飛俠改造頁截圖的水晶造型做五色）",
+      "image_file": "assets/sprites/ui/heroCrystal_orange.webp",
+      "image_bytes": 5596
+    },
+    "heroCrystal_red": {
+      "width": 96,
+      "height": 96,
+      "source": "Codex 生成（generated-review/ui/AA-hero-crystals/hero-crystal-red.png，使用者 2026-11-25 13:44 要求，照小飛俠改造頁截圖的水晶造型做五色）",
+      "image_file": "assets/sprites/ui/heroCrystal_red.webp",
+      "image_bytes": 5012
+    },
+    "workerBusyPortrait": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 重繪（generated-review/ui/AE-worker-dialog/worker-busy-dialog-v1，依 -0j3zNzQdhg 02:08 工人忙碌彈窗的機器人頭像；非像素忠實，細節推定）；Claude 裁掉白邊、加圓角",
+      "image_file": "assets/sprites/ui/workerBusyPortrait.webp",
+      "image_bytes": 7078
+    },
+    "troopRank_S": {
+      "width": 64,
+      "height": 64,
+      "source": "Codex 生成（generated-review/ui/J-research/rank-s-v1，依原版 D 勳章樣式延伸，非逐一原圖）",
+      "image_file": "assets/sprites/ui/troopRank_S.webp",
+      "image_bytes": 2652
+    },
+    "troopRank_A": {
+      "width": 64,
+      "height": 64,
+      "source": "Codex 生成（generated-review/ui/J-research/rank-a-v1，依原版 D 勳章樣式延伸，非逐一原圖）",
+      "image_file": "assets/sprites/ui/troopRank_A.webp",
+      "image_bytes": 2552
+    },
+    "troopRank_B": {
+      "width": 64,
+      "height": 64,
+      "source": "Codex 生成（generated-review/ui/J-research/rank-b-v1，依原版 D 勳章樣式延伸，非逐一原圖）",
+      "image_file": "assets/sprites/ui/troopRank_B.webp",
+      "image_bytes": 2648
+    },
+    "troopRank_C": {
+      "width": 64,
+      "height": 64,
+      "source": "Codex 生成（generated-review/ui/J-research/rank-c-v1，依原版 D 勳章樣式延伸，非逐一原圖）",
+      "image_file": "assets/sprites/ui/troopRank_C.webp",
+      "image_bytes": 2638
+    },
+    "troopRank_D": {
+      "width": 64,
+      "height": 64,
+      "source": "Codex 生成（generated-review/ui/J-research/rank-d-v1，依原版 D 勳章樣式延伸，非逐一原圖）",
+      "image_file": "assets/sprites/ui/troopRank_D.webp",
+      "image_bytes": 2658
+    },
+    "rebirthCountGear": {
+      "width": 72,
+      "height": 72,
+      "source": "Codex 生成（generated-review/ui/J-research/rebirth-count-source-v1，深藍齒輪，數字由程式疊上）",
+      "image_file": "assets/sprites/ui/rebirthCountGear.webp",
+      "image_bytes": 2830
+    },
+    "gearAJ_blackLightning": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_blackLightning，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_blackLightning.webp",
+      "image_bytes": 5248
+    },
+    "gearAJ_blackLightning2": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_blackLightning2，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_blackLightning2.webp",
+      "image_bytes": 5054
+    },
+    "gearAJ_blackLightning3": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_blackLightning3，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_blackLightning3.webp",
+      "image_bytes": 4708
+    },
+    "gearAJ_hermes": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_hermes，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_hermes.webp",
+      "image_bytes": 3854
+    },
+    "gearAJ_hermes2": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_hermes2，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_hermes2.webp",
+      "image_bytes": 3926
+    },
+    "gearAJ_hermes3": {
+      "width": 160,
+      "height": 160,
+      "source": "Codex 依原卡修復（generated-review/ui/BL-original-restoration-20/hermes3-full.png，去掉卡框；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/ui/gearAJ_hermes3.webp",
+      "image_bytes": 4504
+    },
+    "gearAJ_newbieBattery2": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_newbieBattery2，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_newbieBattery2.webp",
+      "image_bytes": 5042
+    },
+    "gearAJ_newbieArmor": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_newbieArmor，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_newbieArmor.webp",
+      "image_bytes": 3682
+    },
+    "gearAJ_compositeArmorII": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex 生成（generated-review/ui/AJ-gear-remaining/gear_compositeArmorII，取代暫用圖；非原版卡圖）",
+      "image_file": "assets/sprites/ui/gearAJ_compositeArmorII.webp",
+      "image_bytes": 2958
+    },
+    "rebirthSteamBack": {
+      "width": 144,
+      "height": 144,
+      "source": "Codex 生成 v2（AP-rebirth-steam，照原版 t6F1Sil7aoc 轉生卡重畫後層熱氣）",
+      "image_file": "assets/sprites/ui/rebirthSteamBack.webp",
+      "image_bytes": 8160
+    },
+    "rebirthSteamFront": {
+      "width": 144,
+      "height": 144,
+      "source": "Codex 生成 v3（AP-rebirth-steam，照原版 t6F1Sil7aoc 轉生卡重畫前層熱氣）",
+      "image_file": "assets/sprites/ui/rebirthSteamFront.webp",
+      "image_bytes": 3870
+    },
+    "guildRaidMap1": {
+      "width": 480,
+      "height": 210,
+      "source": "Codex（generated-review/ui/AQ-guild-raid-map/region-1）：區域 1 照巴哈 77 軍團副本三期簡介頁地圖畫風清晰化，區域 2–4 同畫風新畫，非原版",
+      "image_file": "assets/sprites/ui/guildRaidMap1.webp",
+      "image_bytes": 16916
+    },
+    "guildRaidMap2": {
+      "width": 480,
+      "height": 210,
+      "source": "Codex（generated-review/ui/AQ-guild-raid-map/region-2）：區域 1 照巴哈 77 軍團副本三期簡介頁地圖畫風清晰化，區域 2–4 同畫風新畫，非原版",
+      "image_file": "assets/sprites/ui/guildRaidMap2.webp",
+      "image_bytes": 18350
+    },
+    "guildRaidMap3": {
+      "width": 480,
+      "height": 210,
+      "source": "Codex（generated-review/ui/AQ-guild-raid-map/region-3）：區域 1 照巴哈 77 軍團副本三期簡介頁地圖畫風清晰化，區域 2–4 同畫風新畫，非原版",
+      "image_file": "assets/sprites/ui/guildRaidMap3.webp",
+      "image_bytes": 18950
+    },
+    "guildRaidMap4": {
+      "width": 480,
+      "height": 210,
+      "source": "Codex（generated-review/ui/AQ-guild-raid-map/region-4）：區域 1 照巴哈 77 軍團副本三期簡介頁地圖畫風清晰化，區域 2–4 同畫風新畫，非原版",
+      "image_file": "assets/sprites/ui/guildRaidMap4.webp",
+      "image_bytes": 19604
+    }
+  },
+  "buildings": {
+    "depot": {
+      "width": 36.6,
+      "height": 60,
+      "indicators": [
+        [
+          -10.5,
+          -9
+        ],
+        [
+          -10.5,
+          -14
+        ],
+        [
+          -10.5,
+          -19
+        ]
+      ],
+      "image_file": "assets/sprites/buildings/depot.webp",
+      "image_bytes": 51832
+    },
+    "oilDepot": {
+      "width": 51.6,
+      "height": 61,
+      "image_file": "assets/sprites/buildings/oilDepot.webp",
+      "image_bytes": 44204
+    },
+    "specialFactory": {
+      "width": 36.7,
+      "height": 64,
+      "image_file": "assets/sprites/buildings/specialFactory.webp",
+      "image_bytes": 39056
+    },
+    "training": {
+      "width": 36.3,
+      "height": 59,
+      "image_file": "assets/sprites/buildings/training.webp",
+      "image_bytes": 33222
+    },
+    "hq": {
+      "width": 47.7,
+      "height": 70,
+      "image_file": "assets/sprites/buildings/hq.webp",
+      "image_bytes": 31702
+    },
+    "barracks": {
+      "width": 35.8,
+      "height": 66,
+      "image_file": "assets/sprites/buildings/barracks.webp",
+      "image_bytes": 28328
+    },
+    "transport": {
+      "width": 55.8,
+      "height": 58,
+      "image_file": "assets/sprites/buildings/transport.webp",
+      "image_bytes": 36308
+    },
+    "bunkerDamaged": {
+      "width": 53.9,
+      "height": 32.0,
+      "source": "Codex CX-bunker-half-damaged (below half HP the garrison cannot sortie)",
+      "image_file": "assets/sprites/buildings/bunkerDamaged.webp",
+      "image_bytes": 168122
+    },
+    "bunker": {
+      "width": 53.9,
+      "height": 32,
+      "image_file": "assets/sprites/buildings/bunker.webp",
+      "image_bytes": 28416
+    },
+    "mine": {
+      "width": 23.0,
+      "height": 18,
+      "image_file": "assets/sprites/buildings/mine.webp",
+      "image_bytes": 23142
+    },
+    "house": {
+      "width": 73.4,
+      "height": 38.2,
+      "image_file": "assets/sprites/buildings/house.webp",
+      "image_bytes": 145164
+    },
+    "specialTraining": {
+      "width": 53.7,
+      "height": 56.2,
+      "image_file": "assets/sprites/buildings/specialTraining.webp",
+      "image_bytes": 46306
+    },
+    "heroHall": {
+      "width": 53,
+      "height": 29.812,
+      "anchorY": 13,
+      "image_file": "assets/sprites/buildings/heroHall.webp",
+      "image_bytes": 97466
+    },
+    "siegeCar": {
+      "width": 58,
+      "height": 62.43,
+      "image_file": "assets/sprites/buildings/siegeCar.webp",
+      "image_bytes": 10690
+    },
+    "mediumHouse": {
+      "width": 73.4,
+      "height": 38.2,
+      "image_file": "assets/sprites/buildings/mediumHouse.webp",
+      "image_bytes": 130276
+    },
+    "guildFort": {
+      "width": 70,
+      "height": 70.5,
+      "image_file": "assets/sprites/buildings/guildFort.webp",
+      "image_bytes": 45032
+    },
+    "decoSled": {
+      "width": 40,
+      "height": 39.5,
+      "image_file": "assets/sprites/buildings/decoSled.webp",
+      "image_bytes": 10412
+    },
+    "decoSnowman": {
+      "width": 40,
+      "height": 41.3,
+      "image_file": "assets/sprites/buildings/decoSnowman.webp",
+      "image_bytes": 8786
+    },
+    "deco2012": {
+      "width": 40,
+      "height": 45.4,
+      "image_file": "assets/sprites/buildings/deco2012.webp",
+      "image_bytes": 7780
+    },
+    "decoDragon": {
+      "width": 40,
+      "height": 30.5,
+      "image_file": "assets/sprites/buildings/decoDragon.webp",
+      "image_bytes": 7520
+    },
+    "airMine": {
+      "width": 39.0,
+      "height": 40,
+      "source": "user 2026-11-20 普通防空雷",
+      "image_file": "assets/sprites/buildings/airMine.webp",
+      "image_bytes": 3018
+    },
+    "specialAirMine": {
+      "width": 36.0,
+      "height": 40,
+      "source": "user 2026-11-20 特種防空雷",
+      "image_file": "assets/sprites/buildings/specialAirMine.webp",
+      "image_bytes": 3184
+    },
+    "decoStatueBlast": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CV-redo-gold-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueBlast.webp",
+      "image_bytes": 14228
+    },
+    "decoStatueCyclops": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CV-redo-gold-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueCyclops.webp",
+      "image_bytes": 14442
+    },
+    "decoStatueBeetle": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CV-redo-gold-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueBeetle.webp",
+      "image_bytes": 11514
+    },
+    "decoStatueShield": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueShield.webp",
+      "image_bytes": 14828
+    },
+    "decoStatueHeavy": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueHeavy.webp",
+      "image_bytes": 15764
+    },
+    "decoStatueGoldBeetle": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueGoldBeetle.webp",
+      "image_bytes": 14830
+    },
+    "decoStatueSpider": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueSpider.webp",
+      "image_bytes": 10744
+    },
+    "decoStatueImp": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueImp.webp",
+      "image_bytes": 13098
+    },
+    "decoStatueDestroyer": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueDestroyer.webp",
+      "image_bytes": 14840
+    },
+    "decoStatueHunter": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueHunter.webp",
+      "image_bytes": 14670
+    },
+    "decoStatueDemon": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueDemon.webp",
+      "image_bytes": 17520
+    },
+    "decoStatueRockbeast": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueRockbeast.webp",
+      "image_bytes": 13384
+    },
+    "decoStatueDancer": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueDancer.webp",
+      "image_bytes": 17836
+    },
+    "decoStatueIronman": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueIronman.webp",
+      "image_bytes": 14648
+    },
+    "decoStatueHulk": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueHulk.webp",
+      "image_bytes": 13022
+    },
+    "decoStatueAirForceOne": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueAirForceOne.webp",
+      "image_bytes": 19918
+    },
+    "decoStatueDetector": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueDetector.webp",
+      "image_bytes": 14430
+    },
+    "decoStatueIronHero": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueIronHero.webp",
+      "image_bytes": 16382
+    },
+    "decoStatueKong": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueKong.webp",
+      "image_bytes": 17564
+    },
+    "decoStatueSky": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CU-gold-troop-statues (game unit as model)",
+      "image_file": "assets/sprites/buildings/decoStatueSky.webp",
+      "image_bytes": 20948
+    },
+    "decoStatuePanda": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CO-gold-statues-2 aligned-v2 (original design)",
+      "image_file": "assets/sprites/buildings/decoStatuePanda.webp",
+      "image_bytes": 12902
+    },
+    "decoStatue2026": {
+      "width": 60,
+      "height": 82.2,
+      "source": "Codex CO-gold-statues-2 aligned-v2 (original design)",
+      "image_file": "assets/sprites/buildings/decoStatue2026.webp",
+      "image_bytes": 10320
+    },
+    "decoStatuePeterPan": {
+      "width": 44.57,
+      "height": 55.53,
+      "source": "Codex CW-redo-vip-statues (game unit/hero as model)",
+      "image_file": "assets/sprites/buildings/decoStatuePeterPan.webp",
+      "image_bytes": 28692
+    },
+    "decoStatueBlackKnight": {
+      "width": 40.0,
+      "height": 54.8,
+      "source": "Codex CW-redo-vip-statues (game unit/hero as model)",
+      "image_file": "assets/sprites/buildings/decoStatueBlackKnight.webp",
+      "image_bytes": 16934
+    },
+    "decoStatue": {
+      "width": 40.0,
+      "height": 54.8,
+      "source": "Codex CW-redo-vip-statues (game unit/hero as model)",
+      "image_file": "assets/sprites/buildings/decoStatue.webp",
+      "image_bytes": 18602
+    }
+  },
+  "walls": [
+    {
+      "width": 62,
+      "height": 72.6,
+      "image_file": "assets/sprites/walls/00.webp",
+      "image_bytes": 83402
+    },
+    {
+      "width": 62,
+      "height": 74.6,
+      "image_file": "assets/sprites/walls/01.webp",
+      "image_bytes": 69274
+    },
+    {
+      "width": 62,
+      "height": 72.0,
+      "image_file": "assets/sprites/walls/02.webp",
+      "image_bytes": 34440
+    },
+    {
+      "width": 62,
+      "height": 82.4,
+      "image_file": "assets/sprites/walls/03.webp",
+      "image_bytes": 44772
+    },
+    {
+      "width": 62,
+      "height": 73.0,
+      "image_file": "assets/sprites/walls/04.webp",
+      "image_bytes": 42682
+    },
+    {
+      "width": 62,
+      "height": 71.7,
+      "image_file": "assets/sprites/walls/05.webp",
+      "image_bytes": 33252
+    },
+    {
+      "width": 62,
+      "height": 71.8,
+      "pits": [
+        [
+          -0.001,
+          0.176
+        ],
+        [
+          -0.239,
+          0.31
+        ],
+        [
+          0.236,
+          0.31
+        ],
+        [
+          0.001,
+          0.445
+        ]
+      ],
+      "image_file": "assets/sprites/walls/06.webp",
+      "image_bytes": 16090
+    }
+  ],
+  "resources": {
+    "screw": {
+      "width": 28,
+      "height": 28,
+      "image_file": "assets/sprites/resources/screw.webp",
+      "image_bytes": 16800
+    },
+    "brick": {
+      "width": 28,
+      "height": 28,
+      "image_file": "assets/sprites/resources/brick.webp",
+      "image_bytes": 24842
+    },
+    "crystal": {
+      "width": 28,
+      "height": 28,
+      "image_file": "assets/sprites/resources/crystal.webp",
+      "image_bytes": 21912
+    },
+    "plastic": {
+      "width": 28,
+      "height": 28,
+      "image_file": "assets/sprites/resources/plastic.webp",
+      "image_bytes": 19786
+    },
+    "oil": {
+      "width": 28,
+      "height": 28,
+      "image_file": "assets/sprites/resources/oil.webp",
+      "image_bytes": 15664
+    }
+  },
+  "emblems": {
+    "gemStar": {
+      "width": 25,
+      "height": 25,
+      "image_file": "assets/sprites/emblems/gemStar.webp",
+      "image_bytes": 4064
+    },
+    "star": {
+      "width": 25,
+      "height": 25,
+      "image_file": "assets/sprites/emblems/star.webp",
+      "image_bytes": 111008
+    },
+    "moon": {
+      "width": 25,
+      "height": 25,
+      "image_file": "assets/sprites/emblems/moon.webp",
+      "image_bytes": 114518
+    },
+    "sun": {
+      "width": 25,
+      "height": 25,
+      "image_file": "assets/sprites/emblems/sun.webp",
+      "image_bytes": 232852
+    },
+    "rainbow": {
+      "width": 20,
+      "height": 20,
+      "image_file": "assets/sprites/emblems/rainbow.webp",
+      "image_bytes": 43766
+    },
+    "rainbowV3": {
+      "width": 20,
+      "height": 20,
+      "image_file": "assets/sprites/emblems/rainbowV3.webp",
+      "image_bytes": 4700
+    },
+    "rainbowV3Sheet": {
+      "width": 120,
+      "height": 120,
+      "image_file": "assets/sprites/emblems/rainbowV3Sheet.webp",
+      "image_bytes": 48340
+    }
+  },
+  "ruins": {
+    "gun": {
+      "width": 52,
+      "height": 47.521341463414636,
+      "anchorY": 19.274390243902438,
+      "image_file": "assets/sprites/ruins/gun.webp",
+      "image_bytes": 25550
+    },
+    "cannon": {
+      "width": 52,
+      "height": 47.521341463414636,
+      "anchorY": 15.746951219512194,
+      "image_file": "assets/sprites/ruins/cannon.webp",
+      "image_bytes": 26934
+    },
+    "tesla": {
+      "width": 52,
+      "height": 47.521341463414636,
+      "anchorY": 21.929878048780488,
+      "image_file": "assets/sprites/ruins/tesla.webp",
+      "image_bytes": 20368
+    },
+    "laser": {
+      "width": 52,
+      "height": 34.666666666666664,
+      "anchorY": 16.940104166666664,
+      "image_file": "assets/sprites/ruins/laser.webp",
+      "image_bytes": 19106
+    },
+    "scatter": {
+      "width": 53.7,
+      "height": 40.77,
+      "anchorY": 10,
+      "image_file": "assets/sprites/ruins/scatter.webp",
+      "image_bytes": 32806
+    },
+    "radiation": {
+      "width": 38,
+      "height": 27.42,
+      "anchorY": 10,
+      "image_file": "assets/sprites/ruins/radiation.webp",
+      "image_bytes": 32482
+    },
+    "antiAir": {
+      "width": 75.4,
+      "height": 65.68,
+      "anchorY": 26.27,
+      "image_file": "assets/sprites/ruins/antiAir.webp",
+      "image_bytes": 29440
+    },
+    "beam": {
+      "width": 59.1,
+      "height": 53.67,
+      "anchorY": 21.47,
+      "image_file": "assets/sprites/ruins/beam.webp",
+      "image_bytes": 26782
+    },
+    "brick": {
+      "width": 39.6,
+      "height": 36.08,
+      "anchorY": 14.43,
+      "image_file": "assets/sprites/ruins/brick.webp",
+      "image_bytes": 33906
+    },
+    "bunker": {
+      "width": 67.4,
+      "height": 40.94,
+      "anchorY": 16.38,
+      "image_file": "assets/sprites/ruins/bunker.webp",
+      "image_bytes": 21456
+    },
+    "crystal": {
+      "width": 51.2,
+      "height": 45.37,
+      "anchorY": 18.15,
+      "image_file": "assets/sprites/ruins/crystal.webp",
+      "image_bytes": 29540
+    },
+    "depot": {
+      "width": 45.8,
+      "height": 31.93,
+      "anchorY": 12.77,
+      "image_file": "assets/sprites/ruins/depot.webp",
+      "image_bytes": 34510
+    },
+    "hq": {
+      "width": 59.6,
+      "height": 50.05,
+      "anchorY": 20.02,
+      "image_file": "assets/sprites/ruins/hq.webp",
+      "image_bytes": 29016
+    },
+    "mortar": {
+      "width": 62.5,
+      "height": 52.12,
+      "anchorY": 20.85,
+      "image_file": "assets/sprites/ruins/mortar.webp",
+      "image_bytes": 28106
+    },
+    "oilDepot": {
+      "width": 64.5,
+      "height": 48.25,
+      "anchorY": 19.3,
+      "image_file": "assets/sprites/ruins/oilDepot.webp",
+      "image_bytes": 28060
+    },
+    "plastic": {
+      "width": 33.8,
+      "height": 31.36,
+      "anchorY": 12.54,
+      "image_file": "assets/sprites/ruins/plastic.webp",
+      "image_bytes": 27622
+    },
+    "screw": {
+      "width": 41.2,
+      "height": 37.65,
+      "anchorY": 15.06,
+      "image_file": "assets/sprites/ruins/screw.webp",
+      "image_bytes": 25756
+    },
+    "specialFactory": {
+      "width": 45.9,
+      "height": 33.53,
+      "anchorY": 13.41,
+      "image_file": "assets/sprites/ruins/specialFactory.webp",
+      "image_bytes": 32472
+    },
+    "barracks": {
+      "width": 45.8,
+      "height": 33.01,
+      "anchorY": 13.2,
+      "image_file": "assets/sprites/ruins/barracks.webp",
+      "image_bytes": 27716
+    },
+    "guildFort": {
+      "width": 87.5,
+      "height": 52.47,
+      "anchorY": 20.99,
+      "image_file": "assets/sprites/ruins/guildFort.webp",
+      "image_bytes": 29500
+    },
+    "heroHall": {
+      "width": 53,
+      "height": 29.4,
+      "anchorY": 11.76,
+      "image_file": "assets/sprites/ruins/heroHall.webp",
+      "image_bytes": 43976
+    },
+    "house": {
+      "width": 73.4,
+      "height": 49.03,
+      "anchorY": 19.61,
+      "image_file": "assets/sprites/ruins/house.webp",
+      "image_bytes": 35240
+    },
+    "mediumHouse": {
+      "width": 73.4,
+      "height": 48.17,
+      "anchorY": 19.27,
+      "image_file": "assets/sprites/ruins/mediumHouse.webp",
+      "image_bytes": 29864
+    },
+    "siegeCar": {
+      "width": 72.5,
+      "height": 58.34,
+      "anchorY": 23.34,
+      "image_file": "assets/sprites/ruins/siegeCar.webp",
+      "image_bytes": 31650
+    },
+    "specialTraining": {
+      "width": 67.1,
+      "height": 69.85,
+      "anchorY": 27.94,
+      "image_file": "assets/sprites/ruins/specialTraining.webp",
+      "image_bytes": 64788
+    },
+    "training": {
+      "width": 46.8,
+      "height": 71.3,
+      "anchorY": 28.52,
+      "image_file": "assets/sprites/ruins/training.webp",
+      "image_bytes": 56528
+    },
+    "transport": {
+      "width": 55.1,
+      "height": 34.33,
+      "anchorY": 13.73,
+      "image_file": "assets/sprites/ruins/transport.webp",
+      "image_bytes": 21458
+    },
+    "decoDragon": {
+      "width": 50.0,
+      "height": 37.5,
+      "anchorY": 15.0,
+      "image_file": "assets/sprites/ruins/decoDragon.webp",
+      "image_bytes": 36716
+    },
+    "decoSled": {
+      "width": 50.0,
+      "height": 49.41,
+      "anchorY": 19.76,
+      "image_file": "assets/sprites/ruins/decoSled.webp",
+      "image_bytes": 39732
+    },
+    "decoSnowman": {
+      "width": 50.0,
+      "height": 33.3,
+      "anchorY": 13.32,
+      "image_file": "assets/sprites/ruins/decoSnowman.webp",
+      "image_bytes": 28826
+    }
+  },
+  "effects": {
+    "spellFx_rageRed": {
+      "width": 192,
+      "height": 192,
+      "frames": 8,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellFx_rageRed.webp",
+      "image_bytes": 96578
+    },
+    "spellFx_rage": {
+      "width": 192,
+      "height": 192,
+      "frames": 8,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellFx_rage.webp",
+      "image_bytes": 114308
+    },
+    "spellFx_hypnosis": {
+      "width": 192,
+      "height": 192,
+      "frames": 8,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellFx_hypnosis.webp",
+      "image_bytes": 83994
+    },
+    "spellFx_weaken": {
+      "width": 192,
+      "height": 192,
+      "frames": 8,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellFx_weaken.webp",
+      "image_bytes": 62216
+    },
+    "spellFx_heal": {
+      "width": 192,
+      "height": 192,
+      "frames": 8,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellFx_heal.webp",
+      "image_bytes": 46360
+    },
+    "spellRing_rageRed": {
+      "width": 480,
+      "height": 240,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellRing_rageRed.webp",
+      "image_bytes": 34532
+    },
+    "spellRing_rage": {
+      "width": 480,
+      "height": 240,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellRing_rage.webp",
+      "image_bytes": 33232
+    },
+    "spellRing_hypnosis": {
+      "width": 480,
+      "height": 240,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellRing_hypnosis.webp",
+      "image_bytes": 32280
+    },
+    "spellRing_weaken": {
+      "width": 480,
+      "height": 240,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellRing_weaken.webp",
+      "image_bytes": 27730
+    },
+    "spellRing_heal": {
+      "width": 480,
+      "height": 240,
+      "source": "Codex CB-spells（generated-review/ui/CB-spells，依原版圖示配色；2026-12-02 使用者「都先採用吧」）",
+      "image_file": "assets/sprites/effects/spellRing_heal.webp",
+      "image_bytes": 34726
+    },
+    "weakWallGlow": {
+      "width": 256,
+      "height": 192,
+      "source": "Codex CC-weaken-wall（generated-review/ui/CC-weaken-wall；2026-12-02 使用者「可以 跟 codex 一起實現吧」）",
+      "image_file": "assets/sprites/effects/weakWallGlow.webp",
+      "image_bytes": 11300
+    },
+    "weakWallShard": {
+      "width": 128,
+      "height": 128,
+      "source": "Codex CC-weaken-wall（generated-review/ui/CC-weaken-wall；2026-12-02 使用者「可以 跟 codex 一起實現吧」）",
+      "image_file": "assets/sprites/effects/weakWallShard.webp",
+      "image_bytes": 1306
+    },
+    "weakWallCrack1": {
+      "width": 160,
+      "height": 120,
+      "source": "Codex CC-weaken-wall（generated-review/ui/CC-weaken-wall；2026-12-02 使用者「可以 跟 codex 一起實現吧」）",
+      "image_file": "assets/sprites/effects/weakWallCrack1.webp",
+      "image_bytes": 6324
+    },
+    "weakWallCrack2": {
+      "width": 160,
+      "height": 120,
+      "source": "Codex CC-weaken-wall（generated-review/ui/CC-weaken-wall；2026-12-02 使用者「可以 跟 codex 一起實現吧」）",
+      "image_file": "assets/sprites/effects/weakWallCrack2.webp",
+      "image_bytes": 6732
+    },
+    "weakWallCrack3": {
+      "width": 160,
+      "height": 120,
+      "source": "Codex CC-weaken-wall（generated-review/ui/CC-weaken-wall；2026-12-02 使用者「可以 跟 codex 一起實現吧」）",
+      "image_file": "assets/sprites/effects/weakWallCrack3.webp",
+      "image_bytes": 4230
+    },
+    "weakWallCrack4": {
+      "width": 160,
+      "height": 120,
+      "source": "Codex CC-weaken-wall（generated-review/ui/CC-weaken-wall；2026-12-02 使用者「可以 跟 codex 一起實現吧」）",
+      "image_file": "assets/sprites/effects/weakWallCrack4.webp",
+      "image_bytes": 4570
+    },
+    "flameSheet": {
+      "width": 64,
+      "height": 128,
+      "frames": 24,
+      "source": "程式生成（tools/flame-sheet.py：循環碎形雜訊火焰，24 格 64×128）；光速塔灼熱地面；2026-12-01",
+      "image_file": "assets/sprites/effects/flameSheet.webp",
+      "image_bytes": 42252
+    },
+    "destruction": {
+      "width": 60,
+      "height": 60,
+      "image_file": "assets/sprites/effects/destruction.webp",
+      "image_bytes": 271008
+    },
+    "unitBlood": {
+      "width": 80,
+      "height": 40,
+      "image_file": "assets/sprites/effects/unitBlood.webp",
+      "image_bytes": 3510
+    }
+  },
+  "heroes": {
+    "kong": {
+      "width": 58,
+      "height": 62,
+      "image_file": "assets/sprites/heroes/kong.webp",
+      "image_bytes": 56140
+    },
+    "kong2": {
+      "width": 58,
+      "height": 57.31,
+      "image_file": "assets/sprites/heroes/kong2.webp",
+      "image_bytes": 122284
+    },
+    "kong3": {
+      "width": 58,
+      "height": 60.39,
+      "image_file": "assets/sprites/heroes/kong3.webp",
+      "image_bytes": 124268
+    },
+    "kong4": {
+      "width": 58,
+      "height": 57.27,
+      "image_file": "assets/sprites/heroes/kong4.webp",
+      "image_bytes": 112358
+    },
+    "kong5": {
+      "width": 58,
+      "height": 52.0,
+      "image_file": "assets/sprites/heroes/kong5.webp",
+      "image_bytes": 110544
+    },
+    "kong6": {
+      "width": 58,
+      "height": 53.67,
+      "image_file": "assets/sprites/heroes/kong6.webp",
+      "image_bytes": 132394
+    },
+    "iron": {
+      "width": 58,
+      "height": 50.45,
+      "image_file": "assets/sprites/heroes/iron.webp",
+      "image_bytes": 121624
+    },
+    "hawk": {
+      "width": 58,
+      "height": 60.11,
+      "image_file": "assets/sprites/heroes/hawk.webp",
+      "image_bytes": 102630
+    },
+    "hawk2": {
+      "width": 58,
+      "height": 61.78,
+      "image_file": "assets/sprites/heroes/hawk2.webp",
+      "image_bytes": 114170
+    },
+    "dark": {
+      "width": 58,
+      "height": 59.4,
+      "image_file": "assets/sprites/heroes/dark.webp",
+      "image_bytes": 51294
+    },
+    "sky": {
+      "width": 58,
+      "height": 48.13,
+      "image_file": "assets/sprites/heroes/sky.webp",
+      "image_bytes": 53142
+    },
+    "detector": {
+      "width": 58,
+      "height": 52.68,
+      "image_file": "assets/sprites/heroes/detector.webp",
+      "image_bytes": 54318
+    },
+    "dark2": {
+      "width": 58,
+      "height": 54.69,
+      "image_file": "assets/sprites/heroes/dark2.webp",
+      "image_bytes": 50034
+    },
+    "dark3": {
+      "width": 58,
+      "height": 57.38,
+      "image_file": "assets/sprites/heroes/dark3.webp",
+      "image_bytes": 52596
+    },
+    "dark4": {
+      "width": 58,
+      "height": 53.86,
+      "image_file": "assets/sprites/heroes/dark4.webp",
+      "image_bytes": 56574
+    },
+    "dark5": {
+      "width": 58,
+      "height": 48.06,
+      "image_file": "assets/sprites/heroes/dark5.webp",
+      "image_bytes": 51204
+    },
+    "dark6": {
+      "width": 58,
+      "height": 49.92,
+      "image_file": "assets/sprites/heroes/dark6.webp",
+      "image_bytes": 51312
+    },
+    "detector2": {
+      "width": 58,
+      "height": 51.79,
+      "image_file": "assets/sprites/heroes/detector2.webp",
+      "image_bytes": 51074
+    },
+    "detector3": {
+      "width": 58,
+      "height": 52.51,
+      "image_file": "assets/sprites/heroes/detector3.webp",
+      "image_bytes": 60432
+    },
+    "detector4": {
+      "width": 58,
+      "height": 52.51,
+      "image_file": "assets/sprites/heroes/detector4.webp",
+      "image_bytes": 61192
+    },
+    "detector5": {
+      "width": 58,
+      "height": 49.2,
+      "image_file": "assets/sprites/heroes/detector5.webp",
+      "image_bytes": 56638
+    },
+    "detector6": {
+      "width": 58,
+      "height": 50.96,
+      "image_file": "assets/sprites/heroes/detector6.webp",
+      "image_bytes": 58492
+    },
+    "sky2": {
+      "width": 58,
+      "height": 53.65,
+      "image_file": "assets/sprites/heroes/sky2.webp",
+      "image_bytes": 52594
+    },
+    "sky3": {
+      "width": 58,
+      "height": 72.09,
+      "image_file": "assets/sprites/heroes/sky3.webp",
+      "image_bytes": 71246
+    },
+    "sky4": {
+      "width": 58,
+      "height": 41.74,
+      "image_file": "assets/sprites/heroes/sky4.webp",
+      "image_bytes": 50542
+    },
+    "sky5": {
+      "width": 58,
+      "height": 41.53,
+      "image_file": "assets/sprites/heroes/sky5.webp",
+      "image_bytes": 50736
+    },
+    "sky6": {
+      "width": 58,
+      "height": 37.49,
+      "image_file": "assets/sprites/heroes/sky6.webp",
+      "image_bytes": 49540
+    },
+    "hawk3": {
+      "width": 58,
+      "height": 58.62,
+      "image_file": "assets/sprites/heroes/hawk3.webp",
+      "image_bytes": 52074
+    },
+    "hawk4": {
+      "width": 58,
+      "height": 56.86,
+      "image_file": "assets/sprites/heroes/hawk4.webp",
+      "image_bytes": 48268
+    },
+    "hawk6": {
+      "width": 58,
+      "height": 47.75,
+      "image_file": "assets/sprites/heroes/hawk6.webp",
+      "image_bytes": 48642
+    }
+  },
+  "fences": {
+    "1": {
+      "width": 180,
+      "height": 90,
+      "image_file": "assets/sprites/fences/1.webp",
+      "image_bytes": 27890
+    },
+    "2": {
+      "width": 180,
+      "height": 90,
+      "image_file": "assets/sprites/fences/2.webp",
+      "image_bytes": 38036
+    },
+    "3": {
+      "width": 180,
+      "height": 90,
+      "image_file": "assets/sprites/fences/3.webp",
+      "image_bytes": 45156
+    },
+    "4": {
+      "width": 180,
+      "height": 90,
+      "image_file": "assets/sprites/fences/4.webp",
+      "image_bytes": 47596
+    }
+  },
+  "experimental3d": {
+    "gun": {
+      "frames": 32,
+      "columns": 8,
+      "cellW": 159,
+      "cellH": 200,
+      "pxPerUnit": 122.1,
+      "anchor": [
+        79.15,
+        168.75
+      ],
+      "muzzles": [
+        [
+          132.5,
+          74.8
+        ],
+        [
+          122.5,
+          79.8
+        ],
+        [
+          110.1,
+          83.8
+        ],
+        [
+          95.2,
+          86.6
+        ],
+        [
+          79.2,
+          87.6
+        ],
+        [
+          63.1,
+          86.6
+        ],
+        [
+          48.2,
+          83.8
+        ],
+        [
+          35.8,
+          79.8
+        ],
+        [
+          25.8,
+          74.8
+        ],
+        [
+          18.3,
+          69.2
+        ],
+        [
+          13.1,
+          63.3
+        ],
+        [
+          10.2,
+          57.3
+        ],
+        [
+          9.2,
+          51.3
+        ],
+        [
+          10.2,
+          45.4
+        ],
+        [
+          13.1,
+          39.4
+        ],
+        [
+          18.3,
+          33.5
+        ],
+        [
+          25.8,
+          27.9
+        ],
+        [
+          35.8,
+          22.9
+        ],
+        [
+          48.2,
+          18.8
+        ],
+        [
+          63.1,
+          16.1
+        ],
+        [
+          79.2,
+          15.1
+        ],
+        [
+          95.2,
+          16.1
+        ],
+        [
+          110.1,
+          18.8
+        ],
+        [
+          122.5,
+          22.9
+        ],
+        [
+          132.5,
+          27.9
+        ],
+        [
+          140.0,
+          33.5
+        ],
+        [
+          145.2,
+          39.4
+        ],
+        [
+          148.1,
+          45.4
+        ],
+        [
+          149.1,
+          51.3
+        ],
+        [
+          148.1,
+          57.3
+        ],
+        [
+          145.2,
+          63.3
+        ],
+        [
+          140.0,
+          69.2
+        ]
+      ],
+      "image_file": "assets/sprites/experimental3d/gun.webp",
+      "image_bytes": 218726,
+      "drawWidth": 40.7,
+      "bodyUnits": 1,
+      "note": "Codex tower-scale-palette-v1 gun-long-rear-wide-dome-v5（Claude gun 為底，Z×1.33、加深配色）（Blender 預渲染 32 方向，相機 1.93:1；開發者帳號才看得到的「3D 試作」）"
+    },
+    "cannon": {
+      "frames": 32,
+      "columns": 8,
+      "cellW": 156,
+      "cellH": 216,
+      "pxPerUnit": 132.9,
+      "anchor": [
+        77.7,
+        183.08
+      ],
+      "muzzles": [
+        [
+          135.9,
+          106.2
+        ],
+        [
+          124.9,
+          111.7
+        ],
+        [
+          111.4,
+          116.1
+        ],
+        [
+          95.2,
+          119.1
+        ],
+        [
+          77.7,
+          120.1
+        ],
+        [
+          60.2,
+          119.1
+        ],
+        [
+          44.0,
+          116.1
+        ],
+        [
+          30.5,
+          111.7
+        ],
+        [
+          19.6,
+          106.2
+        ],
+        [
+          11.4,
+          100.1
+        ],
+        [
+          5.8,
+          93.7
+        ],
+        [
+          2.6,
+          87.2
+        ],
+        [
+          1.5,
+          80.7
+        ],
+        [
+          2.6,
+          74.2
+        ],
+        [
+          5.8,
+          67.7
+        ],
+        [
+          11.4,
+          61.2
+        ],
+        [
+          19.6,
+          55.2
+        ],
+        [
+          30.5,
+          49.7
+        ],
+        [
+          44.0,
+          45.3
+        ],
+        [
+          60.2,
+          42.2
+        ],
+        [
+          77.7,
+          41.2
+        ],
+        [
+          95.2,
+          42.2
+        ],
+        [
+          111.4,
+          45.3
+        ],
+        [
+          124.9,
+          49.7
+        ],
+        [
+          135.9,
+          55.2
+        ],
+        [
+          144.0,
+          61.2
+        ],
+        [
+          149.6,
+          67.7
+        ],
+        [
+          152.8,
+          74.2
+        ],
+        [
+          153.9,
+          80.7
+        ],
+        [
+          152.8,
+          87.2
+        ],
+        [
+          149.6,
+          93.7
+        ],
+        [
+          144.0,
+          100.1
+        ]
+      ],
+      "image_file": "assets/sprites/experimental3d/cannon.webp",
+      "image_bytes": 217364,
+      "drawWidth": 44.3,
+      "bodyUnits": 1,
+      "note": "Codex cannon-half-depth-v18（tower-scale-palette-v1）（Blender 預渲染 32 方向，相機 1.93:1；開發者帳號才看得到的「3D 試作」）"
+    },
+    "scatter": {
+      "frames": 32,
+      "columns": 8,
+      "cellW": 162,
+      "cellH": 176,
+      "pxPerUnit": 161.1,
+      "anchor": [
+        80.76,
+        134.53
+      ],
+      "muzzles": [
+        [
+          122.6,
+          64.1
+        ],
+        [
+          114.7,
+          68.1
+        ],
+        [
+          105.0,
+          71.2
+        ],
+        [
+          93.3,
+          73.4
+        ],
+        [
+          80.8,
+          74.2
+        ],
+        [
+          68.2,
+          73.4
+        ],
+        [
+          56.5,
+          71.2
+        ],
+        [
+          46.8,
+          68.1
+        ],
+        [
+          38.9,
+          64.1
+        ],
+        [
+          33.0,
+          59.7
+        ],
+        [
+          29.0,
+          55.1
+        ],
+        [
+          26.7,
+          50.4
+        ],
+        [
+          25.9,
+          45.8
+        ],
+        [
+          26.7,
+          41.1
+        ],
+        [
+          29.0,
+          36.4
+        ],
+        [
+          33.0,
+          31.8
+        ],
+        [
+          38.9,
+          27.4
+        ],
+        [
+          46.8,
+          23.4
+        ],
+        [
+          56.5,
+          20.3
+        ],
+        [
+          68.2,
+          18.1
+        ],
+        [
+          80.8,
+          17.3
+        ],
+        [
+          93.3,
+          18.1
+        ],
+        [
+          105.0,
+          20.3
+        ],
+        [
+          114.7,
+          23.4
+        ],
+        [
+          122.6,
+          27.4
+        ],
+        [
+          128.5,
+          31.8
+        ],
+        [
+          132.5,
+          36.4
+        ],
+        [
+          134.9,
+          41.1
+        ],
+        [
+          135.6,
+          45.8
+        ],
+        [
+          134.9,
+          50.4
+        ],
+        [
+          132.5,
+          55.1
+        ],
+        [
+          128.5,
+          59.7
+        ]
+      ],
+      "image_file": "assets/sprites/experimental3d/scatter.webp",
+      "image_bytes": 226766,
+      "drawWidth": 53.7,
+      "bodyUnits": 1,
+      "note": "Codex tower-scale-palette-v1 scatter（Z×1.30、配色）（Blender 預渲染 32 方向，相機 1.93:1；開發者帳號才看得到的「3D 試作」）"
+    },
+    "beam": {
+      "frames": 32,
+      "columns": 8,
+      "cellW": 157,
+      "cellH": 190,
+      "pxPerUnit": 141.9,
+      "anchor": [
+        78.04,
+        152.71
+      ],
+      "muzzles": [
+        [
+          135.9,
+          92.0
+        ],
+        [
+          125.0,
+          97.5
+        ],
+        [
+          111.3,
+          102.0
+        ],
+        [
+          95.4,
+          104.9
+        ],
+        [
+          78.1,
+          106.0
+        ],
+        [
+          60.7,
+          104.9
+        ],
+        [
+          44.5,
+          101.9
+        ],
+        [
+          31.1,
+          97.5
+        ],
+        [
+          20.2,
+          92.1
+        ],
+        [
+          12.1,
+          86.0
+        ],
+        [
+          6.5,
+          79.6
+        ],
+        [
+          3.3,
+          73.2
+        ],
+        [
+          2.2,
+          66.7
+        ],
+        [
+          3.3,
+          60.2
+        ],
+        [
+          6.5,
+          53.7
+        ],
+        [
+          12.1,
+          47.3
+        ],
+        [
+          20.2,
+          41.3
+        ],
+        [
+          31.1,
+          35.8
+        ],
+        [
+          44.8,
+          31.4
+        ],
+        [
+          60.6,
+          28.4
+        ],
+        [
+          78.0,
+          27.4
+        ],
+        [
+          95.4,
+          28.4
+        ],
+        [
+          111.6,
+          31.4
+        ],
+        [
+          125.0,
+          35.8
+        ],
+        [
+          135.9,
+          41.3
+        ],
+        [
+          144.0,
+          47.3
+        ],
+        [
+          149.6,
+          53.7
+        ],
+        [
+          152.8,
+          60.2
+        ],
+        [
+          153.9,
+          66.7
+        ],
+        [
+          152.8,
+          73.1
+        ],
+        [
+          149.6,
+          79.6
+        ],
+        [
+          144.0,
+          86.0
+        ]
+      ],
+      "image_file": "assets/sprites/experimental3d/beam.webp",
+      "image_bytes": 244008,
+      "drawWidth": 47.3,
+      "bodyUnits": 1,
+      "note": "Codex tower-scale-palette-v1 beam-side-v5（Z×1.36）（Blender 預渲染 32 方向，相機 1.93:1；開發者帳號才看得到的「3D 試作」）"
+    },
+    "antiAir": {
+      "frames": 32,
+      "columns": 8,
+      "cellW": 181,
+      "cellH": 208,
+      "pxPerUnit": 180.9,
+      "anchor": [
+        90.42,
+        160.72
+      ],
+      "muzzles": [
+        [
+          128.0,
+          52.4
+        ],
+        [
+          120.9,
+          55.9
+        ],
+        [
+          112.0,
+          58.8
+        ],
+        [
+          101.7,
+          60.7
+        ],
+        [
+          90.5,
+          61.4
+        ],
+        [
+          79.2,
+          60.8
+        ],
+        [
+          68.7,
+          58.8
+        ],
+        [
+          59.9,
+          55.9
+        ],
+        [
+          52.8,
+          52.3
+        ],
+        [
+          47.6,
+          48.4
+        ],
+        [
+          44.0,
+          44.4
+        ],
+        [
+          41.9,
+          40.2
+        ],
+        [
+          41.3,
+          36.0
+        ],
+        [
+          41.9,
+          31.8
+        ],
+        [
+          44.0,
+          27.6
+        ],
+        [
+          47.6,
+          23.4
+        ],
+        [
+          52.9,
+          19.5
+        ],
+        [
+          59.9,
+          16.0
+        ],
+        [
+          68.8,
+          13.1
+        ],
+        [
+          79.1,
+          11.2
+        ],
+        [
+          90.4,
+          10.5
+        ],
+        [
+          101.6,
+          11.2
+        ],
+        [
+          112.1,
+          13.1
+        ],
+        [
+          121.0,
+          16.0
+        ],
+        [
+          128.0,
+          19.6
+        ],
+        [
+          133.3,
+          23.5
+        ],
+        [
+          136.8,
+          27.5
+        ],
+        [
+          138.9,
+          31.7
+        ],
+        [
+          139.6,
+          35.9
+        ],
+        [
+          138.9,
+          40.1
+        ],
+        [
+          136.9,
+          44.3
+        ],
+        [
+          133.2,
+          48.5
+        ]
+      ],
+      "image_file": "assets/sprites/experimental3d/antiAir.webp",
+      "image_bytes": 239794,
+      "drawWidth": 60.3,
+      "bodyUnits": 1,
+      "note": "Codex tower-scale-palette-v1 antiAir（Z×1.25）（Blender 預渲染 32 方向，相機 1.93:1；開發者帳號才看得到的「3D 試作」）"
+    },
+    "mortar": {
+      "frames": 32,
+      "columns": 8,
+      "cellW": 151,
+      "cellH": 172,
+      "pxPerUnit": 150.0,
+      "anchor": [
+        75.0,
+        133.0
+      ],
+      "muzzles": [
+        [
+          87.0,
+          28.7
+        ],
+        [
+          84.7,
+          29.8
+        ],
+        [
+          81.9,
+          30.7
+        ],
+        [
+          78.6,
+          31.3
+        ],
+        [
+          75.0,
+          31.5
+        ],
+        [
+          71.4,
+          31.3
+        ],
+        [
+          68.1,
+          30.7
+        ],
+        [
+          65.3,
+          29.8
+        ],
+        [
+          63.0,
+          28.7
+        ],
+        [
+          61.3,
+          27.4
+        ],
+        [
+          60.2,
+          26.1
+        ],
+        [
+          59.5,
+          24.7
+        ],
+        [
+          59.3,
+          23.4
+        ],
+        [
+          59.5,
+          22.1
+        ],
+        [
+          60.2,
+          20.7
+        ],
+        [
+          61.3,
+          19.4
+        ],
+        [
+          63.0,
+          18.2
+        ],
+        [
+          65.3,
+          17.0
+        ],
+        [
+          68.1,
+          16.1
+        ],
+        [
+          71.4,
+          15.5
+        ],
+        [
+          75.0,
+          15.3
+        ],
+        [
+          78.6,
+          15.5
+        ],
+        [
+          81.9,
+          16.1
+        ],
+        [
+          84.7,
+          17.0
+        ],
+        [
+          87.0,
+          18.2
+        ],
+        [
+          88.7,
+          19.4
+        ],
+        [
+          89.8,
+          20.7
+        ],
+        [
+          90.5,
+          22.1
+        ],
+        [
+          90.7,
+          23.4
+        ],
+        [
+          90.5,
+          24.7
+        ],
+        [
+          89.8,
+          26.1
+        ],
+        [
+          88.7,
+          27.4
+        ]
+      ],
+      "image_file": "assets/sprites/experimental3d/mortar.webp",
+      "image_bytes": 219430,
+      "drawWidth": 50.0,
+      "bodyUnits": 1,
+      "note": "Codex tower-scale-palette-v1 mortar（Claude mortar v9 為底，Z×1.18、配色）（Blender 預渲染 32 方向，相機 1.93:1；開發者帳號才看得到的「3D 試作」）"
+    }
+  },
+  "heroDirs": {
+    "kong": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/kong.webp",
+      "image_bytes": 49510
+    },
+    "kong2": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/kong2.webp",
+      "image_bytes": 43284
+    },
+    "kong3": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/kong3.webp",
+      "image_bytes": 46632
+    },
+    "kong4": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/kong4.webp",
+      "image_bytes": 47022
+    },
+    "kong5": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/kong5.webp",
+      "image_bytes": 43446
+    },
+    "kong6": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/kong6.webp",
+      "image_bytes": 41034
+    },
+    "dark": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/dark.webp",
+      "image_bytes": 47412
+    },
+    "dark2": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/dark2.webp",
+      "image_bytes": 39370
+    },
+    "dark3": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/dark3.webp",
+      "image_bytes": 46278
+    },
+    "dark4": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/dark4.webp",
+      "image_bytes": 50258
+    },
+    "dark5": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/dark5.webp",
+      "image_bytes": 49338
+    },
+    "dark6": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/dark6.webp",
+      "image_bytes": 47148
+    },
+    "detector": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/detector.webp",
+      "image_bytes": 45490
+    },
+    "detector2": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/detector2.webp",
+      "image_bytes": 47020
+    },
+    "detector3": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/detector3.webp",
+      "image_bytes": 54938
+    },
+    "detector4": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/detector4.webp",
+      "image_bytes": 50616
+    },
+    "detector5": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/detector5.webp",
+      "image_bytes": 54892
+    },
+    "detector6": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/detector6.webp",
+      "image_bytes": 57612
+    },
+    "sky": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/sky.webp",
+      "image_bytes": 39494
+    },
+    "sky2": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/sky2.webp",
+      "image_bytes": 42958
+    },
+    "sky3": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/sky3.webp",
+      "image_bytes": 51504
+    },
+    "sky4": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/sky4.webp",
+      "image_bytes": 39886
+    },
+    "sky5": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/sky5.webp",
+      "image_bytes": 40586
+    },
+    "sky6": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/sky6.webp",
+      "image_bytes": 44974
+    },
+    "hawk": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/hawk.webp",
+      "image_bytes": 43302
+    },
+    "hawk2": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/hawk2.webp",
+      "image_bytes": 38654
+    },
+    "hawk3": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/hawk3.webp",
+      "image_bytes": 39038
+    },
+    "hawk4": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/hawk4.webp",
+      "image_bytes": 38320
+    },
+    "hawk5": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/hawk5.webp",
+      "image_bytes": 40432
+    },
+    "hawk6": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/hawk6.webp",
+      "image_bytes": 40346
+    },
+    "iron": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/iron.webp",
+      "image_bytes": 47240
+    },
+    "iron2": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/iron2.webp",
+      "image_bytes": 41734
+    },
+    "iron3": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/iron3.webp",
+      "image_bytes": 45872
+    },
+    "iron4": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/iron4.webp",
+      "image_bytes": 49376
+    },
+    "iron5": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/iron5.webp",
+      "image_bytes": 46932
+    },
+    "iron6": {
+      "width": 74.24,
+      "height": 74.24,
+      "image_file": "assets/sprites/heroDirs/iron6.webp",
+      "image_bytes": 44244
+    }
+  },
+  "highLevel": {
+    "barracks@4": {
+      "width": 47.8,
+      "height": 66,
+      "level": 4,
+      "note": "2026-12-03 使用者 20:02「兵營四級可以接入」：Codex video-v4（照影片截圖重畫，ui/BU-next15/barracks-video-v4）。",
+      "image_file": "assets/sprites/highLevel/barracks_4.webp",
+      "image_bytes": 34632
+    },
+    "plastic@4": {
+      "width": 33.0,
+      "height": 38,
+      "level": 4,
+      "note": "2026-12-03 使用者 20:02「塑料工廠如果去掉邊邊的話還行」：日版 wiki ポリゴン工場 Lv4/9/15/20 原圖，裁掉灰框、去米色底與陰影（色度去背），對齊 Lv1 底座。",
+      "image_file": "assets/sprites/highLevel/plastic_4.webp",
+      "image_bytes": 5244
+    },
+    "plastic@9": {
+      "width": 34.0,
+      "height": 38,
+      "level": 9,
+      "note": "2026-12-03 使用者 20:02「塑料工廠如果去掉邊邊的話還行」：日版 wiki ポリゴン工場 Lv4/9/15/20 原圖，裁掉灰框、去米色底與陰影（色度去背），對齊 Lv1 底座。",
+      "image_file": "assets/sprites/highLevel/plastic_9.webp",
+      "image_bytes": 5870
+    },
+    "plastic@15": {
+      "width": 32.7,
+      "height": 38,
+      "level": 15,
+      "note": "2026-12-03 使用者 20:02「塑料工廠如果去掉邊邊的話還行」：日版 wiki ポリゴン工場 Lv4/9/15/20 原圖，裁掉灰框、去米色底與陰影（色度去背），對齊 Lv1 底座。",
+      "image_file": "assets/sprites/highLevel/plastic_15.webp",
+      "image_bytes": 6268
+    },
+    "plastic@20": {
+      "width": 34.0,
+      "height": 38,
+      "level": 20,
+      "note": "2026-12-03 使用者 20:02「塑料工廠如果去掉邊邊的話還行」：日版 wiki ポリゴン工場 Lv4/9/15/20 原圖，裁掉灰框、去米色底與陰影（色度去背），對齊 Lv1 底座。",
+      "image_file": "assets/sprites/highLevel/plastic_20.webp",
+      "image_bytes": 6266
+    },
+    "hq@21": {
+      "width": 57.8,
+      "height": 78.0,
+      "level": 21,
+      "source": "Codex BV（generated-review/ui/BV-hq-two-references，影片畫面＋第二張參考合成；使用者 2026-11-30 20:33 採用）",
+      "image_file": "assets/sprites/highLevel/hq_21.webp",
+      "image_bytes": 50834
+    },
+    "training@7": {
+      "width": 51.4,
+      "height": 59,
+      "level": 7,
+      "image_file": "assets/sprites/highLevel/training_7.webp",
+      "image_bytes": 58304
+    },
+    "training@3": {
+      "width": 52.0,
+      "height": 59,
+      "level": 3,
+      "image_file": "assets/sprites/highLevel/training_3.webp",
+      "image_bytes": 58296
+    },
+    "barracks@2": {
+      "width": 48.6,
+      "height": 66,
+      "level": 2,
+      "image_file": "assets/sprites/highLevel/barracks_2.webp",
+      "image_bytes": 38266
+    },
+    "tesla@14": {
+      "width": 39.8,
+      "height": 67,
+      "muzzle": [
+        0.0,
+        -49.4
+      ],
+      "level": 14,
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/tesla_14.webp",
+      "image_bytes": 17676
+    },
+    "tesla@15": {
+      "width": 40.3,
+      "height": 77.1,
+      "muzzle": [
+        0.0,
+        -54.0
+      ],
+      "level": 15,
+      "previousFile": "tesla-lv21.webp",
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/tesla_15.webp",
+      "image_bytes": 19458
+    },
+    "scatter@12": {
+      "width": 52.8,
+      "height": 64,
+      "muzzle": [
+        16.9,
+        -35.2
+      ],
+      "level": 12,
+      "previousFile": "scatter-lv21.webp",
+      "image_file": "assets/sprites/highLevel/scatter_12.webp",
+      "image_bytes": 24162
+    },
+    "scatter@13": {
+      "width": 52.0,
+      "height": 64,
+      "muzzle": [
+        16.6,
+        -35.2
+      ],
+      "level": 13,
+      "image_file": "assets/sprites/highLevel/scatter_13.webp",
+      "image_bytes": 27482
+    },
+    "cannon@14": {
+      "width": 44.3,
+      "height": 67.9,
+      "muzzle": [
+        12.4,
+        -24.4
+      ],
+      "level": 14,
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/cannon_14.webp",
+      "image_bytes": 19284
+    },
+    "cannon@15": {
+      "width": 44.3,
+      "height": 67.5,
+      "muzzle": [
+        12.4,
+        -24.2
+      ],
+      "level": 15,
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/cannon_15.webp",
+      "image_bytes": 21470
+    },
+    "radiation@10": {
+      "width": 36.0,
+      "height": 61,
+      "muzzle": [
+        0.0,
+        -44.0
+      ],
+      "level": 10,
+      "previousFile": "radiation-lv10-hd.webp",
+      "levelRule": "2026-11-24 使用者 21:38：「輻射十級用那個銀色輻射就好了吧」——Lv10（主基地 21 開放，第二高級）用銀色輻射，Lv11／12 用金色輻射（最高級）",
+      "image_file": "assets/sprites/highLevel/radiation_10.webp",
+      "image_bytes": 16846
+    },
+    "beam@10": {
+      "width": 46.4,
+      "height": 56,
+      "muzzle": [
+        12.8,
+        -18.0
+      ],
+      "level": 10,
+      "previousFile": "beam-lv21.webp",
+      "image_file": "assets/sprites/highLevel/beam_10.webp",
+      "image_bytes": 19784
+    },
+    "beam@11": {
+      "width": 47.2,
+      "height": 56,
+      "muzzle": [
+        12.8,
+        -18.0
+      ],
+      "level": 11,
+      "previousFile": "beam-lv11-hd.webp",
+      "image_file": "assets/sprites/highLevel/beam_11.webp",
+      "image_bytes": 24040
+    },
+    "laser@13": {
+      "width": 33.5,
+      "height": 67,
+      "muzzle": [
+        0.0,
+        -56.0
+      ],
+      "level": 13,
+      "previousFile": "laser-hd.webp",
+      "source": "user 2026-11-20 激光塔最高級",
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/laser_13.webp",
+      "image_bytes": 5986
+    },
+    "brick@4": {
+      "width": 31.7,
+      "height": 36,
+      "level": 4,
+      "image_file": "assets/sprites/highLevel/brick_4.webp",
+      "image_bytes": 5472
+    },
+    "brick@9": {
+      "width": 31.7,
+      "height": 36,
+      "level": 9,
+      "image_file": "assets/sprites/highLevel/brick_9.webp",
+      "image_bytes": 5580
+    },
+    "brick@15": {
+      "width": 31.7,
+      "height": 36,
+      "level": 15,
+      "image_file": "assets/sprites/highLevel/brick_15.webp",
+      "image_bytes": 5298
+    },
+    "brick@20": {
+      "width": 31.7,
+      "height": 36,
+      "level": 20,
+      "image_file": "assets/sprites/highLevel/brick_20.webp",
+      "image_bytes": 5406
+    },
+    "screw@4": {
+      "width": 33.0,
+      "height": 49,
+      "level": 4,
+      "image_file": "assets/sprites/highLevel/screw_4.webp",
+      "image_bytes": 6182
+    },
+    "screw@9": {
+      "width": 33.0,
+      "height": 49,
+      "level": 9,
+      "image_file": "assets/sprites/highLevel/screw_9.webp",
+      "image_bytes": 6518
+    },
+    "screw@15": {
+      "width": 33.0,
+      "height": 49,
+      "level": 15,
+      "image_file": "assets/sprites/highLevel/screw_15.webp",
+      "image_bytes": 6344
+    },
+    "screw@20": {
+      "width": 33.0,
+      "height": 49,
+      "level": 20,
+      "image_file": "assets/sprites/highLevel/screw_20.webp",
+      "image_bytes": 6632
+    },
+    "crystal@4": {
+      "width": 41.0,
+      "height": 47,
+      "level": 4,
+      "image_file": "assets/sprites/highLevel/crystal_4.webp",
+      "image_bytes": 7326
+    },
+    "crystal@9": {
+      "width": 41.0,
+      "height": 47,
+      "level": 9,
+      "image_file": "assets/sprites/highLevel/crystal_9.webp",
+      "image_bytes": 7560
+    },
+    "crystal@15": {
+      "width": 41.0,
+      "height": 47,
+      "level": 15,
+      "image_file": "assets/sprites/highLevel/crystal_15.webp",
+      "image_bytes": 8122
+    },
+    "crystal@20": {
+      "width": 41.0,
+      "height": 47,
+      "level": 20,
+      "image_file": "assets/sprites/highLevel/crystal_20.webp",
+      "image_bytes": 7720
+    },
+    "siegeCar@2": {
+      "width": 58,
+      "height": 62.43,
+      "level": 2,
+      "image_file": "assets/sprites/highLevel/siegeCar_2.webp",
+      "image_bytes": 11474
+    },
+    "siegeCar@3": {
+      "width": 58,
+      "height": 62.43,
+      "level": 3,
+      "image_file": "assets/sprites/highLevel/siegeCar_3.webp",
+      "image_bytes": 11272
+    },
+    "oilDepot@2": {
+      "width": 51.6,
+      "height": 61,
+      "level": 2,
+      "image_file": "assets/sprites/highLevel/oilDepot_2.webp",
+      "image_bytes": 30096
+    },
+    "oilDepot@3": {
+      "width": 51.6,
+      "height": 61,
+      "level": 3,
+      "image_file": "assets/sprites/highLevel/oilDepot_3.webp",
+      "image_bytes": 32974
+    },
+    "specialFactory@3": {
+      "width": 36.7,
+      "height": 64,
+      "level": 3,
+      "image_file": "assets/sprites/highLevel/specialFactory_3.webp",
+      "image_bytes": 29588
+    },
+    "transport@2": {
+      "width": 54.4,
+      "height": 58,
+      "level": 2,
+      "image_file": "assets/sprites/highLevel/transport_2.webp",
+      "image_bytes": 45976
+    },
+    "transport@3": {
+      "width": 44.8,
+      "height": 58,
+      "level": 3,
+      "image_file": "assets/sprites/highLevel/transport_3.webp",
+      "image_bytes": 33018
+    },
+    "mortar@6": {
+      "width": 49.4,
+      "height": 57,
+      "muzzle": [
+        6,
+        -43
+      ],
+      "level": 6,
+      "image_file": "assets/sprites/highLevel/mortar_6.webp",
+      "image_bytes": 18700
+    },
+    "mortar@7": {
+      "width": 49.9,
+      "height": 57,
+      "muzzle": [
+        6,
+        -43
+      ],
+      "level": 7,
+      "image_file": "assets/sprites/highLevel/mortar_7.webp",
+      "image_bytes": 20082
+    },
+    "antiAir@8": {
+      "width": 60.3,
+      "height": 54.4,
+      "muzzle": [
+        22,
+        -36
+      ],
+      "level": 8,
+      "image_file": "assets/sprites/highLevel/antiAir_8.webp",
+      "image_bytes": 24696
+    },
+    "antiAir@9": {
+      "width": 60.3,
+      "height": 54.2,
+      "muzzle": [
+        22,
+        -36
+      ],
+      "level": 9,
+      "image_file": "assets/sprites/highLevel/antiAir_9.webp",
+      "image_bytes": 25164
+    },
+    "hq@23": {
+      "width": 58.0,
+      "height": 82.9,
+      "level": 23,
+      "image_file": "assets/sprites/highLevel/hq_23.webp",
+      "image_bytes": 36052
+    },
+    "laser@12": {
+      "width": 33.5,
+      "height": 67,
+      "muzzle": [
+        0.0,
+        -56.0
+      ],
+      "level": 12,
+      "source": "user 2026-11-20 激光塔倒數第二高級",
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/laser_12.webp",
+      "image_bytes": 5336
+    },
+    "hq@22": {
+      "width": 86,
+      "height": 86.9,
+      "level": 22,
+      "image_file": "assets/sprites/highLevel/hq_22.webp",
+      "image_bytes": 59594
+    },
+    "gun@15": {
+      "width": 62.0,
+      "height": 64,
+      "muzzle": [
+        10.0,
+        -31.0
+      ],
+      "level": 15,
+      "source": "Codex 依原圖重繪（generated-review/ui/H-gun-lv14-gold/gun-lv14-v1.png，2026-11-24 採用；三個金色彈筒與原圖 ref-gun-gold 一致，使用者偏好 v1）；舊圖為原圖裁切 assets/reference/towers-hq22/gun-gold.png",
+      "previousFile": "gun-lv14-gold.webp",
+      "levelRule": "2026-11-24 使用者：主基地 21 開放的等級用第二高級外觀，主基地 22／23 開放的等級用最高級外觀",
+      "image_file": "assets/sprites/highLevel/gun_15.webp",
+      "image_bytes": 24570
+    },
+    "radiation@11": {
+      "width": 35.8,
+      "height": 61,
+      "muzzle": [
+        0.0,
+        -44.0
+      ],
+      "level": 11,
+      "previousFile": "radiation-lv11-gold.webp",
+      "note": "2026-11-24 使用者 21:31／21:38：最高兩級用金色輻射 radiation-lv10-hd（原 towers-hq22/radiation-gold.png 其實是金色電磁塔，已不用）。之後若 Codex 畫出更華麗的最高級輻射可再換。",
+      "levelRule": "2026-11-24 使用者：最高兩級（主基地 22／23 開放）用最高級外觀",
+      "image_file": "assets/sprites/highLevel/radiation_11.webp",
+      "image_bytes": 19662
+    }
+  }
+}

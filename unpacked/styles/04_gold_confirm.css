@@ -1,0 +1,4 @@
+.gold-confirm-veil{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35)}.gold-confirm{min-width:240px;max-width:360px;padding:14px 18px;text-align:center;background:linear-gradient(#ffffff,#e4e8ea);border:2px solid #7b8a94;border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.4);color:#222}.gold-confirm p{margin:4px 0 6px;font-size:15px}.gold-confirm b{color:#b8860b}.gold-confirm small{color:#555}
+/* The worker dock's 購買 opens its own small window: give it room so the 確定／取消 box is not cut off
+   (user 2026-12-13 23:28 「購買工人可以增加確認按鈕」 — the box was there but clipped and easy to miss). */
+#panel.confirm-only #inside{min-height:170px}.gold-confirm button{margin-top:10px;min-width:72px}
